@@ -1318,3 +1318,8 @@
 {"ts":1795865956,"k":"tursodatabase/turso#5165","e":"dropped","why":"not_in_board"}
 {"ts":1795865956,"k":"Scottcjn/rustchain-bounties#269","e":"dropped","why":"not_in_board"}
 {"ts":1795865956,"k":"Scottcjn/rustchain-bounties#422","e":"dropped","why":"not_in_board"}
+{"ts":1795886446,"k":"cadence-workflow/cadence-web#1679","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1795886446,"k":"cadence-workflow/cadence-web#1678","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1795886446,"k":"dragonflydb/dragonfly-operator#326","e":"dropped","why":"relevance: 18mo old and quiet"}
+{"ts":1795886446,"k":"kgateway-dev/kgateway#12338","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1795886446,"k":"ossappscollective/OSS-DocumentScanner#586","e":"dropped","why":"closed"}

@@ -3,7 +3,7 @@
   "generatedAt": "2026-11-28T11:39:16.656Z",
   "nextRefreshAt": "2026-11-29T11:39:16.656Z",
   "counts": {
-    "issues": 386,
+    "issues": 381,
     "repos": 276,
     "languages": 10
   },
@@ -16,8 +16,7 @@
     "trinodb/trino#30020",
     "strowk/mcp-k8s-go#60",
     "XRPLF/rippled#6589",
-    "Myriad-Dreamin/tinymist#2059",
-    "kgateway-dev/kgateway#12338"
+    "Myriad-Dreamin/tinymist#2059"
   ],
   "shards": {
     "issues": [
@@ -363,5 +362,6 @@
       "G6_antiFarming": 118
     },
     "passRate": 0.1187
-  }
+  },
+  "revalidatedAt": "2026-11-28T17:20:46.640Z"
 }
