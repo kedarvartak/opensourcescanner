@@ -3,7 +3,7 @@
   "generatedAt": "2026-11-29T11:46:29.569Z",
   "nextRefreshAt": "2026-11-30T11:46:29.569Z",
   "counts": {
-    "issues": 381,
+    "issues": 370,
     "repos": 276,
     "languages": 10
   },
@@ -16,8 +16,7 @@
     "kubevela/kubevela#7101",
     "strowk/mcp-k8s-go#60",
     "near/mpc#3032",
-    "antropos17/Aegis#16",
-    "ChurchCRM/CRM#12106"
+    "antropos17/Aegis#16"
   ],
   "shards": {
     "issues": [
@@ -358,5 +357,5 @@
     },
     "passRate": 0.1165
   },
-  "revalidatedAt": "2026-11-30T02:25:01.023Z"
+  "revalidatedAt": "2026-11-30T21:56:11.808Z"
 }
