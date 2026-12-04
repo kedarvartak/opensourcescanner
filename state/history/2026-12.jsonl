@@ -17,3 +17,9 @@
 {"ts":1796295458,"k":"XRPLF/rippled#6744","e":"dropped","why":"relevance: no activity in 121d"}
 {"ts":1796295458,"k":"RailtownAI/railtracks#940","e":"dropped","why":"takeability: soft-claimed by Parth-Jadhav-2004 1d ago"}
 {"ts":1796295458,"k":"DIGI-UW/OpenELIS-Global-2#3243","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1796373743,"k":"wso2/product-is#27917","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1796373743,"k":"XRPLF/rippled#6661","e":"dropped","why":"relevance: no activity in 121d"}
+{"ts":1796373743,"k":"datazip-inc/olake-go#659","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1796373743,"k":"oss-apps/split-pro#287","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1796373743,"k":"0xfurai/peekaping#244","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1796373743,"k":"build-canaries/nevergreen#380","e":"dropped","why":"relevance: 18mo old and quiet"}
