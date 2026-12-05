@@ -229,3 +229,4 @@
 {"ts":1796471311,"k":"bitcart/bitcart#481","e":"dropped","why":"not_in_board"}
 {"ts":1796471311,"k":"sigp/lighthouse#8100","e":"dropped","why":"not_in_board"}
 {"ts":1796471311,"k":"ClickHouse/clickhouse-kafka-connect#748","e":"dropped","why":"not_in_board"}
+{"ts":1796492606,"k":"suitenumerique/drive#428","e":"dropped","why":"takeability: soft-claimed by prajwalvarma14 0d ago"}
