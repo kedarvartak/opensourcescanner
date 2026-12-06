@@ -230,3 +230,7 @@
 {"ts":1796471311,"k":"sigp/lighthouse#8100","e":"dropped","why":"not_in_board"}
 {"ts":1796471311,"k":"ClickHouse/clickhouse-kafka-connect#748","e":"dropped","why":"not_in_board"}
 {"ts":1796492606,"k":"suitenumerique/drive#428","e":"dropped","why":"takeability: soft-claimed by prajwalvarma14 0d ago"}
+{"ts":1796522505,"k":"zen-browser/desktop#15557","e":"dropped","why":"takeability: assigned"}
+{"ts":1796522505,"k":"radius-project/radius#10028","e":"dropped","why":"takeability: assigned"}
+{"ts":1796522505,"k":"koharu-rs/koharu#548","e":"dropped","why":"closed"}
+{"ts":1796522505,"k":"backstage/community-plugins#4841","e":"dropped","why":"takeability: open linked PR"}
