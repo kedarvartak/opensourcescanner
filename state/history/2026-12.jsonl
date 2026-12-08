@@ -290,3 +290,11 @@
 {"ts":1796682452,"k":"nextcloud/server#62324","e":"dropped","why":"takeability: soft-claimed by Suman-00X 1d ago"}
 {"ts":1796682452,"k":"suitenumerique/drive#429","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1796682452,"k":"apache/lucene#14845","e":"dropped","why":"relevance: no activity in 120d"}
+{"ts":1796764031,"k":"gardener/gardener#14240","e":"dropped","why":"takeability: assigned"}
+{"ts":1796764031,"k":"hexlet-volunteers/hexlet-sicp#1947","e":"dropped","why":"takeability: assigned"}
+{"ts":1796764031,"k":"eclipse-fastbelt/fastbelt#51","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1796764031,"k":"unoplatform/uno#24677","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1796764031,"k":"UCL-ARC/python-tooling#557","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1796764031,"k":"djangonaut-space/wagtail-indymeet#989","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1796764031,"k":"equinor/design-system#4253","e":"dropped","why":"closed"}
+{"ts":1796764031,"k":"magemonkeystudio/fabled#1318","e":"dropped","why":"relevance: no activity in 121d"}

@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-06T11:39:15.613Z",
   "nextRefreshAt": "2026-12-07T11:39:15.613Z",
   "counts": {
-    "issues": 366,
+    "issues": 358,
     "repos": 268,
     "languages": 10
   },
@@ -12,7 +12,6 @@
     "geeksforsocialchange/PlaceCal#3272",
     "lightninglabs/wavelength#665",
     "strukturag/nextcloud-spreed-signaling#1041",
-    "hexlet-volunteers/hexlet-sicp#1947",
     "f3d-app/f3d#3386",
     "manyfold3d/manyfold#4826",
     "hackforla/website#8672",
@@ -386,5 +385,5 @@
     },
     "passRate": 0.139
   },
-  "revalidatedAt": "2026-12-07T22:27:32.374Z"
+  "revalidatedAt": "2026-12-08T21:07:11.643Z"
 }
