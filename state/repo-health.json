@@ -22,13 +22,13 @@
     "hasTests": false
   },
   "Azure/LogicAppsUX": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 8,
-    "outsiderMergeRate": 0.875,
-    "mergedCount": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 0.7333333333333333,
+    "mergedCount": 11,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 2,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": false
   },
@@ -99,13 +99,13 @@
     "hasTests": false
   },
   "upstash/context7": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 3,
-    "outsiderMergeRate": 0.6666666666666666,
-    "mergedCount": 2,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 15,
-    "responseSamples": 6,
+    "medianResponseHours": 10,
+    "responseSamples": 4,
     "hasCI": true,
     "hasTests": false
   },
@@ -121,12 +121,12 @@
     "hasTests": false
   },
   "immich-app/immich": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 4,
-    "outsiderMergeRate": 0,
-    "mergedCount": 0,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.7,
+    "mergedCount": 7,
     "rottingPRs": 0,
-    "medianResponseHours": 1,
+    "medianResponseHours": 0,
     "responseSamples": 14,
     "hasCI": true,
     "hasTests": false
@@ -143,13 +143,13 @@
     "hasTests": false
   },
   "glific/glific-frontend": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 13,
-    "outsiderMergeRate": 0.8461538461538461,
-    "mergedCount": 11,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.8,
+    "mergedCount": 8,
     "rottingPRs": 0,
-    "medianResponseHours": 21,
-    "responseSamples": 3,
+    "medianResponseHours": 22,
+    "responseSamples": 4,
     "hasCI": true,
     "hasTests": false
   },
@@ -352,13 +352,13 @@
     "hasTests": true
   },
   "nipoppy/nipoppy": {
-    "computedAt": "2026-11-01T10:22:56.077Z",
-    "outsiderPRs": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 15,
     "outsiderMergeRate": 1,
-    "mergedCount": 5,
+    "mergedCount": 15,
     "rottingPRs": 0,
-    "medianResponseHours": 49,
-    "responseSamples": 9,
+    "medianResponseHours": 0,
+    "responseSamples": 14,
     "hasCI": true,
     "hasTests": true
   },
@@ -396,13 +396,13 @@
     "hasTests": true
   },
   "spcl/serverless-benchmarks": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 0.14285714285714285,
-    "mergedCount": 1,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 0,
+    "outsiderMergeRate": null,
+    "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 89,
-    "responseSamples": 5,
+    "medianResponseHours": 13,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": true
   },
@@ -418,24 +418,24 @@
     "hasTests": false
   },
   "external-secrets/external-secrets": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 2,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
     "outsiderMergeRate": 0.5,
-    "mergedCount": 1,
+    "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 1,
-    "responseSamples": 15,
+    "medianResponseHours": 2,
+    "responseSamples": 9,
     "hasCI": true,
     "hasTests": true
   },
   "xataio/pgstream": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 1,
-    "mergedCount": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 18,
+    "outsiderMergeRate": 0.7777777777777778,
+    "mergedCount": 14,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 1,
+    "medianResponseHours": 295,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": false
   },
@@ -517,18 +517,18 @@
     "hasTests": true
   },
   "rancher/k3k": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 0.3333333333333333,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 0.6666666666666666,
     "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 17,
-    "responseSamples": 10,
+    "medianResponseHours": 25,
+    "responseSamples": 7,
     "hasCI": true,
     "hasTests": true
   },
   "zitadel/zitadel": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 1,
     "outsiderMergeRate": 0,
     "mergedCount": 0,
@@ -550,13 +550,13 @@
     "hasTests": true
   },
   "perses/perses": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 13,
-    "outsiderMergeRate": 0.9230769230769231,
-    "mergedCount": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 12,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 1,
+    "medianResponseHours": 23,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": false
   },
@@ -594,13 +594,13 @@
     "hasTests": false
   },
   "openebs/zfs-localpv": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 14,
-    "outsiderMergeRate": 0.9285714285714286,
-    "mergedCount": 13,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 1,
+    "mergedCount": 15,
     "rottingPRs": 0,
-    "medianResponseHours": 69,
-    "responseSamples": 27,
+    "medianResponseHours": 68,
+    "responseSamples": 28,
     "hasCI": true,
     "hasTests": true
   },
@@ -682,21 +682,21 @@
     "hasTests": false
   },
   "near/mpc": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 1,
-    "mergedCount": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 0.8888888888888888,
+    "mergedCount": 8,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 2,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": false
   },
   "spiceai/spiceai": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 0.6666666666666666,
-    "mergedCount": 4,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 14,
+    "outsiderMergeRate": 1,
+    "mergedCount": 14,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -715,13 +715,13 @@
     "hasTests": false
   },
   "Rust-GPU/rust-gpu": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 18,
-    "outsiderMergeRate": 0.4444444444444444,
-    "mergedCount": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 16,
+    "outsiderMergeRate": 0.5625,
+    "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": 22,
-    "responseSamples": 20,
+    "medianResponseHours": 16,
+    "responseSamples": 23,
     "hasCI": true,
     "hasTests": true
   },
@@ -869,13 +869,13 @@
     "hasTests": true
   },
   "apache/seatunnel": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 3,
-    "outsiderMergeRate": 1,
-    "mergedCount": 3,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 0,
+    "outsiderMergeRate": null,
+    "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 7,
-    "responseSamples": 5,
+    "medianResponseHours": 0,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": false
   },
@@ -968,13 +968,13 @@
     "hasTests": false
   },
   "FreeCAD/FreeCAD": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 5,
-    "outsiderMergeRate": 0.8,
-    "mergedCount": 4,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 0.3333333333333333,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 1,
-    "responseSamples": 5,
+    "medianResponseHours": 13,
+    "responseSamples": 4,
     "hasCI": true,
     "hasTests": true
   },
@@ -990,13 +990,13 @@
     "hasTests": true
   },
   "deskflow/deskflow": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 0.16666666666666666,
-    "mergedCount": 1,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0,
+    "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 12,
-    "responseSamples": 27,
+    "medianResponseHours": 6,
+    "responseSamples": 31,
     "hasCI": true,
     "hasTests": false
   },
@@ -1067,13 +1067,13 @@
     "hasTests": false
   },
   "jfalcou/eve": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 0,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 14,
-    "responseSamples": 13,
+    "medianResponseHours": 1,
+    "responseSamples": 19,
     "hasCI": true,
     "hasTests": true
   },
@@ -1133,13 +1133,13 @@
     "hasTests": false
   },
   "orcasound/orcahello": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 17,
-    "outsiderMergeRate": 0.9411764705882353,
-    "mergedCount": 16,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 1,
+    "mergedCount": 15,
     "rottingPRs": 0,
-    "medianResponseHours": 2,
-    "responseSamples": 11,
+    "medianResponseHours": 8,
+    "responseSamples": 10,
     "hasCI": true,
     "hasTests": false
   },
@@ -1166,13 +1166,13 @@
     "hasTests": true
   },
   "manyfold3d/manyfold": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 0.6666666666666666,
-    "mergedCount": 4,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 11,
+    "outsiderMergeRate": 0.9090909090909091,
+    "mergedCount": 10,
     "rottingPRs": 0,
-    "medianResponseHours": 19,
-    "responseSamples": 14,
+    "medianResponseHours": null,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": false
   },
@@ -1221,10 +1221,10 @@
     "hasTests": true
   },
   "hexlet-volunteers/hexlet-sicp": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 17,
-    "outsiderMergeRate": 0.9411764705882353,
-    "mergedCount": 16,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 19,
+    "outsiderMergeRate": 0.9473684210526315,
+    "mergedCount": 18,
     "rottingPRs": 0,
     "medianResponseHours": 9,
     "responseSamples": 3,
@@ -1232,10 +1232,10 @@
     "hasTests": true
   },
   "pulumi/pulumi-awsx": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 21,
-    "outsiderMergeRate": 0.9523809523809523,
-    "mergedCount": 20,
+    "outsiderMergeRate": 0.9047619047619048,
+    "mergedCount": 19,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -1243,13 +1243,13 @@
     "hasTests": false
   },
   "rancher/dashboard": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 1,
-    "outsiderMergeRate": 1,
-    "mergedCount": 1,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 0,
+    "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
-    "responseSamples": 14,
+    "medianResponseHours": 15,
+    "responseSamples": 11,
     "hasCI": true,
     "hasTests": false
   },
@@ -1694,13 +1694,13 @@
     "hasTests": false
   },
   "VATSIM-UK/UK-Sector-File": {
-    "computedAt": "2026-09-29T09:52:34.383Z",
-    "outsiderPRs": 5,
-    "outsiderMergeRate": 1,
-    "mergedCount": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 0.7777777777777778,
+    "mergedCount": 7,
     "rottingPRs": 0,
-    "medianResponseHours": 108,
-    "responseSamples": 10,
+    "medianResponseHours": 124,
+    "responseSamples": 9,
     "hasCI": true,
     "hasTests": false
   },
@@ -2189,13 +2189,13 @@
     "hasTests": false
   },
   "AprilSylph/XKit-Rewritten": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 2,
-    "outsiderMergeRate": 0.5,
-    "mergedCount": 1,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 0.7142857142857143,
+    "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
-    "responseSamples": 25,
+    "medianResponseHours": 1,
+    "responseSamples": 22,
     "hasCI": true,
     "hasTests": false
   },
@@ -2255,13 +2255,13 @@
     "hasTests": false
   },
   "medic/cht-core": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 0.5,
-    "mergedCount": 3,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 0,
+    "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 1,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": true
   },
@@ -2288,10 +2288,10 @@
     "hasTests": false
   },
   "layer5io/layer5-academy": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 19,
-    "outsiderMergeRate": 0.5789473684210527,
-    "mergedCount": 11,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 18,
+    "outsiderMergeRate": 0.5555555555555556,
+    "mergedCount": 10,
     "rottingPRs": 1,
     "medianResponseHours": null,
     "responseSamples": 1,
@@ -2332,13 +2332,13 @@
     "hasTests": false
   },
   "podman-desktop/podman-desktop": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.9333333333333333,
-    "mergedCount": 14,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 1,
+    "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": 5,
-    "responseSamples": 6,
+    "medianResponseHours": 3,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": true
   },
@@ -2453,13 +2453,13 @@
     "hasTests": false
   },
   "zowe/zowe-explorer-vscode": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 0.8571428571428571,
-    "mergedCount": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.9,
+    "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": 26,
-    "responseSamples": 14,
+    "medianResponseHours": 17,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": false
   },
@@ -2497,7 +2497,7 @@
     "hasTests": false
   },
   "UTDNebula/utd-trends": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 15,
     "outsiderMergeRate": 0.8,
     "mergedCount": 12,
@@ -2585,13 +2585,13 @@
     "hasTests": false
   },
   "oss-apps/split-pro": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 9,
-    "outsiderMergeRate": 0.7777777777777778,
-    "mergedCount": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.8,
+    "mergedCount": 8,
     "rottingPRs": 0,
-    "medianResponseHours": 127,
-    "responseSamples": 15,
+    "medianResponseHours": 57,
+    "responseSamples": 16,
     "hasCI": true,
     "hasTests": true
   },
@@ -2629,10 +2629,10 @@
     "hasTests": false
   },
   "backstage/community-plugins": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 16,
     "outsiderMergeRate": 1,
-    "mergedCount": 12,
+    "mergedCount": 16,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -2673,7 +2673,7 @@
     "hasTests": false
   },
   "gbdev/rgbds-live": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 23,
     "outsiderMergeRate": 0.7391304347826086,
     "mergedCount": 17,
@@ -2717,24 +2717,24 @@
     "hasTests": false
   },
   "zen-browser/desktop": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 5,
-    "outsiderMergeRate": 0.6,
-    "mergedCount": 3,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 0.6666666666666666,
+    "mergedCount": 6,
     "rottingPRs": 0,
-    "medianResponseHours": 1,
-    "responseSamples": 9,
+    "medianResponseHours": 3,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": false
   },
   "hackforla/website": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 8,
     "outsiderMergeRate": 0.25,
     "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 8,
-    "responseSamples": 25,
+    "medianResponseHours": 7,
+    "responseSamples": 24,
     "hasCI": true,
     "hasTests": true
   },
@@ -2838,13 +2838,13 @@
     "hasTests": false
   },
   "camunda/camunda-modeler": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 9,
-    "outsiderMergeRate": 0.8888888888888888,
-    "mergedCount": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 11,
+    "outsiderMergeRate": 0.9090909090909091,
+    "mergedCount": 10,
     "rottingPRs": 0,
-    "medianResponseHours": 15,
-    "responseSamples": 14,
+    "medianResponseHours": 40,
+    "responseSamples": 9,
     "hasCI": true,
     "hasTests": true
   },
@@ -3036,13 +3036,13 @@
     "hasTests": true
   },
   "sgl-project/sglang": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 0,
-    "responseSamples": 3,
+    "medianResponseHours": null,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": true
   },
@@ -3080,13 +3080,13 @@
     "hasTests": true
   },
   "BSC-ES/autosubmit": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
     "outsiderMergeRate": 1,
-    "mergedCount": 5,
+    "mergedCount": 4,
     "rottingPRs": 0,
-    "medianResponseHours": 2,
-    "responseSamples": 15,
+    "medianResponseHours": 1,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": true
   },
@@ -3113,13 +3113,13 @@
     "hasTests": true
   },
   "falconry/falcon": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 15,
     "outsiderMergeRate": 0.13333333333333333,
     "mergedCount": 2,
     "rottingPRs": 0,
     "medianResponseHours": 10,
-    "responseSamples": 26,
+    "responseSamples": 25,
     "hasCI": true,
     "hasTests": true
   },
@@ -3190,13 +3190,13 @@
     "hasTests": false
   },
   "kgateway-dev/kgateway": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 12,
-    "outsiderMergeRate": 0.5833333333333334,
-    "mergedCount": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 1,
+    "mergedCount": 3,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 2,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": true
   },
@@ -3256,13 +3256,13 @@
     "hasTests": false
   },
   "kubevela/kubevela": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 5,
     "outsiderMergeRate": 1,
-    "mergedCount": 8,
+    "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": 1,
-    "responseSamples": 5,
+    "medianResponseHours": 4,
+    "responseSamples": 6,
     "hasCI": true,
     "hasTests": true
   },
@@ -3289,13 +3289,13 @@
     "hasTests": true
   },
   "SurgeDM/Surge": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 11,
-    "outsiderMergeRate": 1,
-    "mergedCount": 11,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 0.7142857142857143,
+    "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": 12,
-    "responseSamples": 9,
+    "medianResponseHours": 13,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": false
   },
@@ -3322,13 +3322,13 @@
     "hasTests": false
   },
   "saivedant169/AegisFlow": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 20,
-    "outsiderMergeRate": 0.5,
-    "mergedCount": 10,
+    "outsiderMergeRate": 0.35,
+    "mergedCount": 7,
     "rottingPRs": 0,
     "medianResponseHours": 84,
-    "responseSamples": 14,
+    "responseSamples": 12,
     "hasCI": true,
     "hasTests": true
   },
@@ -3344,10 +3344,10 @@
     "hasTests": true
   },
   "openchoreo/openchoreo": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 16,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 2,
     "outsiderMergeRate": 1,
-    "mergedCount": 16,
+    "mergedCount": 2,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -3355,13 +3355,13 @@
     "hasTests": true
   },
   "Kuadrant/mcp-gateway": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 18,
-    "outsiderMergeRate": 0.8888888888888888,
-    "mergedCount": 16,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 19,
+    "outsiderMergeRate": 0.8947368421052632,
+    "mergedCount": 17,
     "rottingPRs": 0,
-    "medianResponseHours": 188,
-    "responseSamples": 5,
+    "medianResponseHours": 169,
+    "responseSamples": 6,
     "hasCI": true,
     "hasTests": true
   },
@@ -3421,13 +3421,13 @@
     "hasTests": false
   },
   "open-cluster-management-io/argocd-pull-integration": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 24,
-    "outsiderMergeRate": 0.75,
-    "mergedCount": 18,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 25,
+    "outsiderMergeRate": 0.76,
+    "mergedCount": 19,
     "rottingPRs": 0,
-    "medianResponseHours": 6,
-    "responseSamples": 20,
+    "medianResponseHours": 7,
+    "responseSamples": 18,
     "hasCI": true,
     "hasTests": true
   },
@@ -3531,13 +3531,13 @@
     "hasTests": false
   },
   "scylladb/scylla-rust-driver": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 5,
-    "outsiderMergeRate": 1,
-    "mergedCount": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 0.8571428571428571,
+    "mergedCount": 6,
     "rottingPRs": 0,
-    "medianResponseHours": 6,
-    "responseSamples": 7,
+    "medianResponseHours": 5,
+    "responseSamples": 15,
     "hasCI": true,
     "hasTests": true
   },
@@ -3553,13 +3553,13 @@
     "hasTests": false
   },
   "Myriad-Dreamin/tinymist": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 1,
-    "mergedCount": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 102,
-    "responseSamples": 6,
+    "medianResponseHours": 96,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": true
   },
@@ -3619,24 +3619,24 @@
     "hasTests": true
   },
   "ferriskey/ferriskey": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.9333333333333333,
-    "mergedCount": 14,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 8,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 6,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 0,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": false
   },
   "Automattic/harper": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 0.8333333333333334,
-    "mergedCount": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 1,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 11,
-    "responseSamples": 8,
+    "medianResponseHours": 4,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": false
   },
@@ -3652,13 +3652,13 @@
     "hasTests": false
   },
   "apache/iceberg-rust": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 1,
-    "mergedCount": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 0,
+    "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 2,
+    "medianResponseHours": 0,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": false
   },
@@ -3784,13 +3784,13 @@
     "hasTests": true
   },
   "0xMiden/miden-vm": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 8,
-    "outsiderMergeRate": 0.875,
-    "mergedCount": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 11,
+    "outsiderMergeRate": 0.9090909090909091,
+    "mergedCount": 10,
     "rottingPRs": 0,
-    "medianResponseHours": 71,
-    "responseSamples": 3,
+    "medianResponseHours": null,
+    "responseSamples": 2,
     "hasCI": true,
     "hasTests": true
   },
@@ -3806,13 +3806,13 @@
     "hasTests": false
   },
   "tursodatabase/turso": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 7,
     "outsiderMergeRate": 1,
-    "mergedCount": 6,
+    "mergedCount": 7,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 2,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": true
   },
@@ -3905,10 +3905,10 @@
     "hasTests": false
   },
   "rtk-ai/rtk": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
-    "mergedCount": 0,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.5,
+    "mergedCount": 2,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -3971,13 +3971,13 @@
     "hasTests": false
   },
   "DIGI-UW/OpenELIS-Global-2": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
-    "responseSamples": 5,
+    "medianResponseHours": 1,
+    "responseSamples": 4,
     "hasCI": true,
     "hasTests": false
   },
@@ -4004,13 +4004,13 @@
     "hasTests": false
   },
   "wso2/product-is": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 22,
-    "outsiderMergeRate": 0.8181818181818182,
-    "mergedCount": 18,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 24,
+    "outsiderMergeRate": 0.6666666666666666,
+    "mergedCount": 16,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 1,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": false
   },
@@ -4037,21 +4037,21 @@
     "hasTests": false
   },
   "trinodb/trino": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 3,
-    "outsiderMergeRate": 1,
-    "mergedCount": 3,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 0.8333333333333334,
+    "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
-    "responseSamples": 11,
+    "medianResponseHours": 0,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": false
   },
   "hiero-ledger/hiero-mirror-node": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 23,
-    "outsiderMergeRate": 0.9565217391304348,
-    "mergedCount": 22,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 21,
+    "outsiderMergeRate": 0.9047619047619048,
+    "mergedCount": 19,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -4103,13 +4103,13 @@
     "hasTests": false
   },
   "grimmory-tools/grimmory": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 10,
-    "outsiderMergeRate": 0.7,
-    "mergedCount": 7,
+    "outsiderMergeRate": 0.9,
+    "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": 10,
-    "responseSamples": 3,
+    "medianResponseHours": null,
+    "responseSamples": 2,
     "hasCI": true,
     "hasTests": false
   },
@@ -4224,13 +4224,13 @@
     "hasTests": false
   },
   "zowe/api-layer": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 13,
-    "outsiderMergeRate": 0.8461538461538461,
-    "mergedCount": 11,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 14,
+    "outsiderMergeRate": 1,
+    "mergedCount": 14,
     "rottingPRs": 0,
-    "medianResponseHours": 7,
-    "responseSamples": 11,
+    "medianResponseHours": 15,
+    "responseSamples": 10,
     "hasCI": true,
     "hasTests": false
   },
@@ -4323,13 +4323,13 @@
     "hasTests": true
   },
   "aethersdr/AetherSDR": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 1,
-    "outsiderMergeRate": 1,
-    "mergedCount": 1,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 0.8571428571428571,
+    "mergedCount": 6,
     "rottingPRs": 0,
-    "medianResponseHours": 6,
-    "responseSamples": 6,
+    "medianResponseHours": 7,
+    "responseSamples": 10,
     "hasCI": true,
     "hasTests": true
   },
@@ -4356,13 +4356,13 @@
     "hasTests": false
   },
   "f3d-app/f3d": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 0.8571428571428571,
-    "mergedCount": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 5,
+    "outsiderMergeRate": 1,
+    "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
-    "responseSamples": 24,
+    "medianResponseHours": 2,
+    "responseSamples": 25,
     "hasCI": true,
     "hasTests": false
   },
@@ -4422,13 +4422,13 @@
     "hasTests": true
   },
   "unoplatform/uno": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 2,
-    "outsiderMergeRate": 0.5,
-    "mergedCount": 1,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 0,
+    "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 2,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": false
   },
@@ -4444,24 +4444,24 @@
     "hasTests": true
   },
   "TypNull/Tubifarry": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 24,
     "outsiderMergeRate": 0.5416666666666666,
     "mergedCount": 13,
     "rottingPRs": 0,
-    "medianResponseHours": 11,
-    "responseSamples": 35,
+    "medianResponseHours": 10,
+    "responseSamples": 34,
     "hasCI": true,
     "hasTests": false
   },
   "C7-Game/OpenCiv3": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 8,
-    "outsiderMergeRate": 0.875,
-    "mergedCount": 7,
+    "outsiderMergeRate": 1,
+    "mergedCount": 8,
     "rottingPRs": 0,
-    "medianResponseHours": 103,
-    "responseSamples": 6,
+    "medianResponseHours": 22,
+    "responseSamples": 4,
     "hasCI": true,
     "hasTests": false
   },
@@ -4477,9 +4477,9 @@
     "hasTests": false
   },
   "freerange/jam-coop": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 21,
-    "outsiderMergeRate": 0.7619047619047619,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 20,
+    "outsiderMergeRate": 0.8,
     "mergedCount": 16,
     "rottingPRs": 0,
     "medianResponseHours": 78,
@@ -4499,10 +4499,10 @@
     "hasTests": true
   },
   "geeksforsocialchange/PlaceCal": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 16,
-    "outsiderMergeRate": 0.875,
-    "mergedCount": 14,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 1,
+    "mergedCount": 15,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 1,
@@ -4587,13 +4587,13 @@
     "hasTests": true
   },
   "symfony/symfony": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 0,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 42,
-    "responseSamples": 17,
+    "medianResponseHours": 14,
+    "responseSamples": 11,
     "hasCI": true,
     "hasTests": false
   },
@@ -4631,9 +4631,9 @@
     "hasTests": true
   },
   "OpenRailAssociation/netzgrafik-editor-frontend": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 17,
-    "outsiderMergeRate": 0.7058823529411765,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 12,
+    "outsiderMergeRate": 1,
     "mergedCount": 12,
     "rottingPRs": 0,
     "medianResponseHours": null,
@@ -4796,7 +4796,7 @@
     "hasTests": true
   },
   "ArcadeMakerSources/ArcadeMaker": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 3,
     "outsiderMergeRate": 0.6666666666666666,
     "mergedCount": 2,
@@ -4862,24 +4862,24 @@
     "hasTests": true
   },
   "cosmos/evm": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 12,
-    "outsiderMergeRate": 0.75,
-    "mergedCount": 9,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 0.6666666666666666,
+    "mergedCount": 10,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 1,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": true
   },
   "medik8s/self-node-remediation": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 0.6,
-    "mergedCount": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 12,
+    "outsiderMergeRate": 0.5833333333333334,
+    "mergedCount": 7,
     "rottingPRs": 0,
-    "medianResponseHours": 23,
-    "responseSamples": 25,
+    "medianResponseHours": 21,
+    "responseSamples": 27,
     "hasCI": true,
     "hasTests": false
   },
@@ -4950,19 +4950,19 @@
     "hasTests": false
   },
   "swisstopo/swissgeol-viewer-suite": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 10,
     "outsiderMergeRate": 0.8,
     "mergedCount": 8,
     "rottingPRs": 0,
-    "medianResponseHours": 92,
-    "responseSamples": 7,
+    "medianResponseHours": 47,
+    "responseSamples": 6,
     "hasCI": true,
     "hasTests": false
   },
   "snowflakedb/terraform-provider-snowflake": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 11,
     "outsiderMergeRate": 0,
     "mergedCount": 0,
     "rottingPRs": 0,
@@ -5027,13 +5027,13 @@
     "hasTests": false
   },
   "Murmele/Gittyup": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 3,
-    "outsiderMergeRate": 0.6666666666666666,
-    "mergedCount": 2,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 2,
+    "outsiderMergeRate": 0.5,
+    "mergedCount": 1,
     "rottingPRs": 0,
     "medianResponseHours": 16,
-    "responseSamples": 18,
+    "responseSamples": 17,
     "hasCI": true,
     "hasTests": true
   },
@@ -5159,7 +5159,7 @@
     "hasTests": true
   },
   "OakLoaf/PluginUpdater": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 21,
     "outsiderMergeRate": 0.6666666666666666,
     "mergedCount": 14,
@@ -5181,10 +5181,10 @@
     "hasTests": true
   },
   "canonical/mir": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 3,
-    "outsiderMergeRate": 1,
-    "mergedCount": 3,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 5,
+    "outsiderMergeRate": 0.8,
+    "mergedCount": 4,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -5236,12 +5236,12 @@
     "hasTests": true
   },
   "stan-dev/math": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 5,
-    "outsiderMergeRate": 0.4,
-    "mergedCount": 2,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 0.42857142857142855,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 10,
+    "medianResponseHours": 12,
     "responseSamples": 14,
     "hasCI": true,
     "hasTests": true
@@ -5445,10 +5445,10 @@
     "hasTests": false
   },
   "hiero-ledger/hiero-consensus-node": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 0.8333333333333334,
-    "mergedCount": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 1,
+    "mergedCount": 3,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -5643,7 +5643,7 @@
     "hasTests": false
   },
   "mi6/ic-ui-kit": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 22,
     "outsiderMergeRate": 0.6818181818181818,
     "mergedCount": 15,
@@ -5698,13 +5698,13 @@
     "hasTests": true
   },
   "urlvet/urlvet": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 18,
     "outsiderMergeRate": 0.5555555555555556,
     "mergedCount": 10,
     "rottingPRs": 0,
     "medianResponseHours": 10,
-    "responseSamples": 4,
+    "responseSamples": 6,
     "hasCI": true,
     "hasTests": false
   },
@@ -5753,13 +5753,13 @@
     "hasTests": false
   },
   "MerginMaps/mobile": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 0.8571428571428571,
-    "mergedCount": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 13,
+    "outsiderMergeRate": 0.9230769230769231,
+    "mergedCount": 12,
     "rottingPRs": 0,
-    "medianResponseHours": 44,
-    "responseSamples": 7,
+    "medianResponseHours": 37,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": true
   },
@@ -5874,24 +5874,24 @@
     "hasTests": true
   },
   "GraphiteEditor/Graphite": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 2,
+    "outsiderMergeRate": 0,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 2,
+    "medianResponseHours": 3,
     "responseSamples": 8,
     "hasCI": true,
     "hasTests": false
   },
   "prefix-dev/pixi": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 0.9,
-    "mergedCount": 9,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 13,
+    "outsiderMergeRate": 0.7692307692307693,
+    "mergedCount": 10,
     "rottingPRs": 0,
-    "medianResponseHours": 5,
-    "responseSamples": 6,
+    "medianResponseHours": 9,
+    "responseSamples": 14,
     "hasCI": true,
     "hasTests": true
   },
@@ -6105,13 +6105,13 @@
     "hasTests": true
   },
   "GyulyVGC/sniffnet": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 14,
-    "outsiderMergeRate": 0.8571428571428571,
-    "mergedCount": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 17,
+    "outsiderMergeRate": 0.8235294117647058,
+    "mergedCount": 14,
     "rottingPRs": 0,
-    "medianResponseHours": 7,
-    "responseSamples": 24,
+    "medianResponseHours": 9,
+    "responseSamples": 26,
     "hasCI": true,
     "hasTests": false
   },
@@ -6127,7 +6127,7 @@
     "hasTests": false
   },
   "mozilla/translations": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 5,
     "outsiderMergeRate": 0.2,
     "mergedCount": 1,
@@ -6237,13 +6237,13 @@
     "hasTests": false
   },
   "koharu-rs/koharu": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 12,
-    "outsiderMergeRate": 1,
-    "mergedCount": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 22,
+    "outsiderMergeRate": 0.9090909090909091,
+    "mergedCount": 20,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 2,
+    "medianResponseHours": 0,
+    "responseSamples": 7,
     "hasCI": true,
     "hasTests": false
   },
@@ -6347,13 +6347,13 @@
     "hasTests": true
   },
   "apache/iggy": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 16,
-    "outsiderMergeRate": 1,
-    "mergedCount": 16,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.9,
+    "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 0,
+    "medianResponseHours": 16,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": false
   },
@@ -6468,21 +6468,21 @@
     "hasTests": false
   },
   "tramhao/termusic": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 5,
     "outsiderMergeRate": 1,
     "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": 6,
-    "responseSamples": 21,
+    "medianResponseHours": 10,
+    "responseSamples": 22,
     "hasCI": true,
     "hasTests": false
   },
   "apache/sedona": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 4,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
     "outsiderMergeRate": 1,
-    "mergedCount": 4,
+    "mergedCount": 10,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 2,
@@ -6523,7 +6523,7 @@
     "hasTests": true
   },
   "NOAA-OWP/ngen": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 21,
     "outsiderMergeRate": 0.9523809523809523,
     "mergedCount": 20,
@@ -6567,10 +6567,10 @@
     "hasTests": true
   },
   "getsentry/sentry-unity": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 12,
-    "outsiderMergeRate": 1,
-    "mergedCount": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 19,
+    "outsiderMergeRate": 0.9473684210526315,
+    "mergedCount": 18,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 2,
@@ -6688,13 +6688,13 @@
     "hasTests": true
   },
   "superradcompany/microsandbox": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 0.8,
-    "mergedCount": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 1,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 7,
-    "responseSamples": 10,
+    "medianResponseHours": null,
+    "responseSamples": 2,
     "hasCI": true,
     "hasTests": false
   },
@@ -6820,29 +6820,29 @@
     "hasTests": false
   },
   "kubefleet-dev/kubefleet": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 0.8,
-    "mergedCount": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 0.6666666666666666,
+    "mergedCount": 4,
     "rottingPRs": 0,
-    "medianResponseHours": 149,
-    "responseSamples": 5,
+    "medianResponseHours": null,
+    "responseSamples": 2,
     "hasCI": true,
     "hasTests": true
   },
   "nicolastakashi/prom-analytics-proxy": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
     "outsiderMergeRate": 1,
-    "mergedCount": 7,
+    "mergedCount": 4,
     "rottingPRs": 0,
-    "medianResponseHours": 543,
-    "responseSamples": 4,
+    "medianResponseHours": 936,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": false
   },
   "0xMiden/compiler": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 5,
     "outsiderMergeRate": 0.6,
     "mergedCount": 3,
@@ -6908,13 +6908,13 @@
     "hasTests": true
   },
   "hydroshare/hydroshare": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 0.7,
-    "mergedCount": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 0.8333333333333334,
+    "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": 21,
-    "responseSamples": 4,
+    "medianResponseHours": 79,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": false
   },
@@ -6952,7 +6952,7 @@
     "hasTests": true
   },
   "jabrena/plinth": {
-    "computedAt": "2026-11-17T11:52:33.599Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 24,
     "outsiderMergeRate": 1,
     "mergedCount": 24,
@@ -7227,7 +7227,7 @@
     "hasTests": true
   },
   "Hylozoic/hylo": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 2,
     "outsiderMergeRate": 0.5,
     "mergedCount": 1,
@@ -7282,13 +7282,13 @@
     "hasTests": true
   },
   "skyf0xx/hedgehog": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 0.8,
-    "mergedCount": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 12,
+    "outsiderMergeRate": 0.8333333333333334,
+    "mergedCount": 10,
     "rottingPRs": 0,
-    "medianResponseHours": 0,
-    "responseSamples": 26,
+    "medianResponseHours": 1,
+    "responseSamples": 16,
     "hasCI": true,
     "hasTests": false
   },
@@ -7414,10 +7414,10 @@
     "hasTests": false
   },
   "openPMD/openPMD-api": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 0.8571428571428571,
-    "mergedCount": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 0.8333333333333334,
+    "mergedCount": 5,
     "rottingPRs": 0,
     "medianResponseHours": 124,
     "responseSamples": 11,
@@ -7513,13 +7513,13 @@
     "hasTests": true
   },
   "NOAA-FIMS/FIMS": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 14,
-    "outsiderMergeRate": 0.9285714285714286,
-    "mergedCount": 13,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 20,
+    "outsiderMergeRate": 1,
+    "mergedCount": 20,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 0,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": true
   },
@@ -7579,13 +7579,13 @@
     "hasTests": false
   },
   "DeltaV-Station/Delta-v": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 5,
-    "outsiderMergeRate": 0.6,
-    "mergedCount": 3,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 2,
+    "outsiderMergeRate": 1,
+    "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 2,
+    "medianResponseHours": 1,
+    "responseSamples": 9,
     "hasCI": true,
     "hasTests": false
   },
@@ -7634,10 +7634,10 @@
     "hasTests": true
   },
   "ymtdzzz/otel-tui": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.8,
-    "mergedCount": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 16,
+    "outsiderMergeRate": 0.8125,
+    "mergedCount": 13,
     "rottingPRs": 0,
     "medianResponseHours": 90,
     "responseSamples": 12,
@@ -7788,7 +7788,7 @@
     "hasTests": true
   },
   "ulyssa/iamb": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 5,
     "outsiderMergeRate": 1,
     "mergedCount": 5,
@@ -7953,13 +7953,13 @@
     "hasTests": false
   },
   "nextcloud/server": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
-    "mergedCount": 0,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 1,
+    "mergedCount": 10,
     "rottingPRs": 0,
-    "medianResponseHours": 0,
-    "responseSamples": 3,
+    "medianResponseHours": 11,
+    "responseSamples": 9,
     "hasCI": true,
     "hasTests": true
   },
@@ -7975,13 +7975,13 @@
     "hasTests": true
   },
   "goharbor/harbor-cli": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 0,
-    "responseSamples": 8,
+    "medianResponseHours": null,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": true
   },
@@ -8052,25 +8052,25 @@
     "hasTests": true
   },
   "sanger/sequencescape": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.9333333333333333,
-    "mergedCount": 14,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 16,
+    "outsiderMergeRate": 0.8125,
+    "mergedCount": 13,
     "rottingPRs": 0,
-    "medianResponseHours": 12,
-    "responseSamples": 18,
+    "medianResponseHours": 19,
+    "responseSamples": 17,
     "hasCI": true,
     "hasTests": true
   },
   "opentofu/opentofu.org": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 19,
-    "outsiderMergeRate": 0.8421052631578947,
-    "mergedCount": 16,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 18,
+    "outsiderMergeRate": 0.8333333333333334,
+    "mergedCount": 15,
     "rottingPRs": 0,
     "medianResponseHours": 1,
     "responseSamples": 9,
-    "hasCI": true,
+    "hasCI": false,
     "hasTests": false
   },
   "excalidraw/excalidraw": {
@@ -8085,10 +8085,10 @@
     "hasTests": false
   },
   "Jij-Inc/ommx": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 9,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
     "outsiderMergeRate": 1,
-    "mergedCount": 9,
+    "mergedCount": 10,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 1,
@@ -8393,7 +8393,7 @@
     "hasTests": false
   },
   "docker/model-runner": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 23,
     "outsiderMergeRate": 0.9130434782608695,
     "mergedCount": 21,
@@ -8558,9 +8558,9 @@
     "hasTests": false
   },
   "OpenShock/API": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 17,
-    "outsiderMergeRate": 0.8235294117647058,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 16,
+    "outsiderMergeRate": 0.875,
     "mergedCount": 14,
     "rottingPRs": 0,
     "medianResponseHours": 15,
@@ -8778,13 +8778,13 @@
     "hasTests": false
   },
   "pear-devs/pear-desktop": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 0,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": true
   },
@@ -8866,10 +8866,10 @@
     "hasTests": false
   },
   "cloudoperators/greenhouse": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 19,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 16,
     "outsiderMergeRate": 1,
-    "mergedCount": 19,
+    "mergedCount": 16,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -8921,13 +8921,13 @@
     "hasTests": false
   },
   "WayfireWM/wayfire": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 14,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 12,
     "outsiderMergeRate": 0,
     "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": 7,
-    "responseSamples": 11,
+    "responseSamples": 13,
     "hasCI": true,
     "hasTests": true
   },
@@ -9009,13 +9009,13 @@
     "hasTests": false
   },
   "nunit/nunit": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 9,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 11,
     "outsiderMergeRate": 1,
-    "mergedCount": 9,
+    "mergedCount": 11,
     "rottingPRs": 0,
-    "medianResponseHours": 4,
-    "responseSamples": 17,
+    "medianResponseHours": 8,
+    "responseSamples": 18,
     "hasCI": true,
     "hasTests": false
   },
@@ -9053,7 +9053,7 @@
     "hasTests": false
   },
   "Infleqtion/client-superstaq": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 17,
     "outsiderMergeRate": 0.9411764705882353,
     "mergedCount": 16,
@@ -9240,13 +9240,13 @@
     "hasTests": true
   },
   "marimo-team/marimo": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 1,
     "outsiderMergeRate": 1,
-    "mergedCount": 8,
+    "mergedCount": 1,
     "rottingPRs": 0,
-    "medianResponseHours": 14,
-    "responseSamples": 8,
+    "medianResponseHours": 5,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": true
   },
@@ -9262,18 +9262,18 @@
     "hasTests": false
   },
   "conda/rattler": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 11,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 17,
     "outsiderMergeRate": 1,
-    "mergedCount": 11,
+    "mergedCount": 17,
     "rottingPRs": 0,
-    "medianResponseHours": 17,
-    "responseSamples": 5,
+    "medianResponseHours": 39,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": false
   },
   "Inferara/inference": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 25,
     "outsiderMergeRate": 1,
     "mergedCount": 25,
@@ -9306,7 +9306,7 @@
     "hasTests": true
   },
   "ForNeVeR/TruePath": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 11,
     "outsiderMergeRate": 1,
     "mergedCount": 11,
@@ -9559,10 +9559,10 @@
     "hasTests": true
   },
   "ClickHouse/clickhouse-kafka-connect": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 2,
-    "outsiderMergeRate": 0.5,
-    "mergedCount": 1,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 0,
+    "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": 212,
     "responseSamples": 4,
@@ -9570,13 +9570,13 @@
     "hasTests": false
   },
   "AutoPas/AutoPas": {
-    "computedAt": "2026-10-07T10:07:00.121Z",
-    "outsiderPRs": 9,
-    "outsiderMergeRate": 1,
-    "mergedCount": 9,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 63,
-    "responseSamples": 6,
+    "medianResponseHours": 329,
+    "responseSamples": 4,
     "hasCI": true,
     "hasTests": true
   },
@@ -9614,13 +9614,13 @@
     "hasTests": false
   },
   "traPtitech/traQ_S-UI": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.9333333333333333,
-    "mergedCount": 14,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 1,
+    "mergedCount": 6,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 2,
+    "medianResponseHours": 51,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": true
   },
@@ -9768,13 +9768,13 @@
     "hasTests": false
   },
   "Inidar1/terraria-modder": {
-    "computedAt": "2026-10-09T10:22:59.449Z",
-    "outsiderPRs": 9,
-    "outsiderMergeRate": 0.8888888888888888,
-    "mergedCount": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.9,
+    "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": 534,
-    "responseSamples": 11,
+    "medianResponseHours": 512,
+    "responseSamples": 14,
     "hasCI": true,
     "hasTests": false
   },
@@ -9823,13 +9823,13 @@
     "hasTests": false
   },
   "kcp-dev/kcp": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 14,
-    "outsiderMergeRate": 0.7142857142857143,
-    "mergedCount": 10,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 0.8,
+    "mergedCount": 12,
     "rottingPRs": 0,
-    "medianResponseHours": 2,
-    "responseSamples": 8,
+    "medianResponseHours": 1,
+    "responseSamples": 16,
     "hasCI": true,
     "hasTests": true
   },
@@ -9845,10 +9845,10 @@
     "hasTests": true
   },
   "btcpay-monero/btcpayserver-monero-plugin": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 10,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
     "outsiderMergeRate": 1,
-    "mergedCount": 10,
+    "mergedCount": 9,
     "rottingPRs": 0,
     "medianResponseHours": 74,
     "responseSamples": 12,
@@ -9889,24 +9889,24 @@
     "hasTests": false
   },
   "UCL-ARC/python-tooling": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 18,
-    "outsiderMergeRate": 0.9444444444444444,
-    "mergedCount": 17,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 17,
+    "outsiderMergeRate": 0.9411764705882353,
+    "mergedCount": 16,
     "rottingPRs": 0,
     "medianResponseHours": 4,
-    "responseSamples": 22,
+    "responseSamples": 23,
     "hasCI": true,
     "hasTests": true
   },
   "valeriansaliou/sonic": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 9,
-    "outsiderMergeRate": 0.8888888888888888,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.8,
     "mergedCount": 8,
     "rottingPRs": 0,
-    "medianResponseHours": 1,
-    "responseSamples": 28,
+    "medianResponseHours": 0,
+    "responseSamples": 27,
     "hasCI": true,
     "hasTests": false
   },
@@ -9922,10 +9922,10 @@
     "hasTests": false
   },
   "finos/fluxnova-modeler": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 14,
-    "outsiderMergeRate": 0.8571428571428571,
-    "mergedCount": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 13,
+    "outsiderMergeRate": 0.8461538461538461,
+    "mergedCount": 11,
     "rottingPRs": 0,
     "medianResponseHours": 311,
     "responseSamples": 3,
@@ -9966,7 +9966,7 @@
     "hasTests": false
   },
   "chnzzh/lenovo-logo-changer": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 10,
     "outsiderMergeRate": 1,
     "mergedCount": 10,
@@ -9988,21 +9988,21 @@
     "hasTests": false
   },
   "jsinger67/parol": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 24,
-    "outsiderMergeRate": 0.9583333333333334,
-    "mergedCount": 23,
+    "outsiderMergeRate": 0.9166666666666666,
+    "mergedCount": 22,
     "rottingPRs": 0,
     "medianResponseHours": 0,
-    "responseSamples": 23,
+    "responseSamples": 21,
     "hasCI": true,
     "hasTests": false
   },
   "FoundationDB/fdb-record-layer": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 7,
     "outsiderMergeRate": 1,
-    "mergedCount": 5,
+    "mergedCount": 7,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -10021,21 +10021,21 @@
     "hasTests": false
   },
   "finos/fluxnova-bpm-platform": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 10,
     "outsiderMergeRate": 0.9,
     "mergedCount": 9,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 0,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": false
   },
   "genn-team/genn": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 12,
-    "outsiderMergeRate": 0.9166666666666666,
-    "mergedCount": 11,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.9,
+    "mergedCount": 9,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 1,
@@ -10131,13 +10131,13 @@
     "hasTests": true
   },
   "open-rmf/rmf_site": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 0.8571428571428571,
-    "mergedCount": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 0.8333333333333334,
+    "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": 54,
-    "responseSamples": 16,
+    "medianResponseHours": 51,
+    "responseSamples": 17,
     "hasCI": true,
     "hasTests": false
   },
@@ -10219,10 +10219,10 @@
     "hasTests": false
   },
   "ChurchCRM/CRM": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 0.8571428571428571,
-    "mergedCount": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 0.9333333333333333,
+    "mergedCount": 14,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -10307,7 +10307,7 @@
     "hasTests": true
   },
   "gianfrancodemarco/resume-builder": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 6,
     "outsiderMergeRate": 1,
     "mergedCount": 6,
@@ -10340,24 +10340,24 @@
     "hasTests": false
   },
   "openzim/sotoki": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 8,
-    "outsiderMergeRate": 0.75,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 0.6666666666666666,
     "mergedCount": 6,
     "rottingPRs": 0,
     "medianResponseHours": 24,
-    "responseSamples": 16,
+    "responseSamples": 14,
     "hasCI": true,
     "hasTests": true
   },
   "kubestellar/kubestellar": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 8,
-    "outsiderMergeRate": 0.875,
-    "mergedCount": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 13,
+    "outsiderMergeRate": 0.8461538461538461,
+    "mergedCount": 11,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 0,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": true
   },
@@ -10472,7 +10472,7 @@
     "hasTests": true
   },
   "OpenGIS/waymark-wp": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 9,
     "outsiderMergeRate": 0.4444444444444444,
     "mergedCount": 4,
@@ -10516,7 +10516,7 @@
     "hasTests": true
   },
   "tqec/tqec": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 12,
     "outsiderMergeRate": 1,
     "mergedCount": 12,
@@ -10560,13 +10560,13 @@
     "hasTests": false
   },
   "dataiku/kiji-proxy": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 8,
-    "outsiderMergeRate": 0.625,
-    "mergedCount": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 11,
+    "outsiderMergeRate": 0.8181818181818182,
+    "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": 152,
-    "responseSamples": 5,
+    "medianResponseHours": 153,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": true
   },
@@ -10593,10 +10593,10 @@
     "hasTests": false
   },
   "RMC-14/RMC-14": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 14,
-    "outsiderMergeRate": 0.8571428571428571,
-    "mergedCount": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 1,
+    "mergedCount": 1,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -10703,18 +10703,18 @@
     "hasTests": true
   },
   "jspsych/jsPsych": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 0.8333333333333334,
-    "mergedCount": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
-    "responseSamples": 5,
+    "medianResponseHours": 387,
+    "responseSamples": 4,
     "hasCI": true,
     "hasTests": false
   },
   "sierra-research/tau2-bench": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 9,
     "outsiderMergeRate": 0.8888888888888888,
     "mergedCount": 8,
@@ -10725,35 +10725,35 @@
     "hasTests": true
   },
   "m2lines/Samudra": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": 2,
-    "responseSamples": 11,
+    "responseSamples": 12,
     "hasCI": true,
     "hasTests": true
   },
   "equinor/ert": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 17,
-    "outsiderMergeRate": 0.7058823529411765,
-    "mergedCount": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 14,
+    "outsiderMergeRate": 0.9285714285714286,
+    "mergedCount": 13,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 2,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": true
   },
   "awslabs/keys_values": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
     "outsiderMergeRate": 1,
-    "mergedCount": 6,
+    "mergedCount": 4,
     "rottingPRs": 0,
-    "medianResponseHours": 29,
-    "responseSamples": 12,
+    "medianResponseHours": 52,
+    "responseSamples": 14,
     "hasCI": true,
     "hasTests": true
   },
@@ -10791,13 +10791,13 @@
     "hasTests": true
   },
   "qumo-dev/gomoqt": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 1,
-    "outsiderMergeRate": 1,
-    "mergedCount": 1,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 0,
+    "outsiderMergeRate": null,
+    "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": 21,
-    "responseSamples": 13,
+    "responseSamples": 11,
     "hasCI": true,
     "hasTests": false
   },
@@ -10813,21 +10813,21 @@
     "hasTests": true
   },
   "llm-d-incubation/llm-d-fast-model-actuation": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 9,
-    "outsiderMergeRate": 0.7777777777777778,
-    "mergedCount": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 8,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 6,
     "rottingPRs": 0,
-    "medianResponseHours": 4,
-    "responseSamples": 26,
+    "medianResponseHours": 2,
+    "responseSamples": 22,
     "hasCI": true,
     "hasTests": true
   },
   "grafana/cloudcost-exporter": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.8666666666666667,
-    "mergedCount": 13,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 16,
+    "outsiderMergeRate": 0.875,
+    "mergedCount": 14,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -10835,13 +10835,13 @@
     "hasTests": false
   },
   "fullsend-ai/fullsend": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 8,
     "outsiderMergeRate": 1,
-    "mergedCount": 6,
+    "mergedCount": 8,
     "rottingPRs": 0,
     "medianResponseHours": 0,
-    "responseSamples": 8,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": false
   },
@@ -10857,7 +10857,7 @@
     "hasTests": true
   },
   "georust/netcdf": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 18,
     "outsiderMergeRate": 0.6666666666666666,
     "mergedCount": 12,
@@ -10879,7 +10879,7 @@
     "hasTests": true
   },
   "rosenpass/rosenpass": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 11,
     "outsiderMergeRate": 0,
     "mergedCount": 0,
@@ -10912,13 +10912,13 @@
     "hasTests": false
   },
   "google/xls": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 17,
-    "outsiderMergeRate": 0.8823529411764706,
-    "mergedCount": 15,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 16,
+    "outsiderMergeRate": 1,
+    "mergedCount": 16,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 1,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": false
   },
@@ -10978,10 +10978,10 @@
     "hasTests": false
   },
   "antropos17/Aegis": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.9333333333333333,
-    "mergedCount": 14,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 14,
+    "outsiderMergeRate": 0.8571428571428571,
+    "mergedCount": 12,
     "rottingPRs": 0,
     "medianResponseHours": 75,
     "responseSamples": 6,
@@ -11011,23 +11011,23 @@
     "hasTests": true
   },
   "nextcloud/tables": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 13,
-    "outsiderMergeRate": 0.9230769230769231,
-    "mergedCount": 12,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 18,
+    "outsiderMergeRate": 0.8888888888888888,
+    "mergedCount": 16,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 2,
+    "medianResponseHours": 17,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": true
   },
   "ecmwf/WeatherGenerator": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.5333333333333333,
-    "mergedCount": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 11,
+    "outsiderMergeRate": 0.2727272727272727,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 4,
+    "medianResponseHours": 5,
     "responseSamples": 10,
     "hasCI": true,
     "hasTests": true
@@ -11055,10 +11055,10 @@
     "hasTests": false
   },
   "theopenlane/core": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 1,
-    "mergedCount": 10,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 12,
+    "outsiderMergeRate": 0.9166666666666666,
+    "mergedCount": 11,
     "rottingPRs": 0,
     "medianResponseHours": 0,
     "responseSamples": 4,
@@ -11066,43 +11066,43 @@
     "hasTests": false
   },
   "dotnet/maui": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 21,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 11,
     "outsiderMergeRate": 1,
-    "mergedCount": 21,
+    "mergedCount": 11,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 0,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": false
   },
   "mrveiss/AutoBot-AI": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 0,
-    "responseSamples": 3,
+    "medianResponseHours": 1,
+    "responseSamples": 6,
     "hasCI": true,
     "hasTests": false
   },
   "codeforboston/maple": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 5,
     "outsiderMergeRate": 1,
     "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": 5,
-    "responseSamples": 6,
+    "medianResponseHours": 2,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": true
   },
   "gephi/gephi-lite": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 14,
-    "outsiderMergeRate": 0.35714285714285715,
-    "mergedCount": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 0.4,
+    "mergedCount": 6,
     "rottingPRs": 1,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -11132,21 +11132,21 @@
     "hasTests": true
   },
   "natcap/invest": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 19,
-    "outsiderMergeRate": 0.7894736842105263,
-    "mergedCount": 15,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 18,
+    "outsiderMergeRate": 0.7222222222222222,
+    "mergedCount": 13,
     "rottingPRs": 0,
-    "medianResponseHours": 5,
+    "medianResponseHours": 161,
     "responseSamples": 5,
     "hasCI": true,
     "hasTests": true
   },
   "Aiven-Open/bigquery-connector-for-apache-kafka": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 12,
-    "outsiderMergeRate": 0.8333333333333334,
-    "mergedCount": 10,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 11,
+    "outsiderMergeRate": 0.8181818181818182,
+    "mergedCount": 9,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -11253,13 +11253,13 @@
     "hasTests": true
   },
   "Scottcjn/Rustchain": {
-    "computedAt": "2026-11-27T12:06:40.826Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 0,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 1058,
-    "responseSamples": 13,
+    "medianResponseHours": 41,
+    "responseSamples": 20,
     "hasCI": true,
     "hasTests": true
   },
@@ -11297,18 +11297,18 @@
     "hasTests": false
   },
   "CurvineIO/curvine": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 3,
-    "outsiderMergeRate": 1,
-    "mergedCount": 3,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 0,
+    "outsiderMergeRate": null,
+    "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 0,
-    "responseSamples": 4,
+    "medianResponseHours": null,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": false
   },
   "git-bahn/git-igitt": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 10,
     "outsiderMergeRate": 0.9,
     "mergedCount": 9,
@@ -11319,21 +11319,21 @@
     "hasTests": false
   },
   "writerslogic/warm": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 3,
-    "outsiderMergeRate": 0.6666666666666666,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 11,
+    "outsiderMergeRate": 0.18181818181818182,
     "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 20,
-    "responseSamples": 15,
+    "medianResponseHours": 40,
+    "responseSamples": 22,
     "hasCI": true,
     "hasTests": true
   },
   "diennea/carapaceproxy": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 24,
-    "outsiderMergeRate": 0.9583333333333334,
-    "mergedCount": 23,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 20,
+    "outsiderMergeRate": 1,
+    "mergedCount": 20,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -11352,29 +11352,29 @@
     "hasTests": true
   },
   "OpenMarch/OpenMarch": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 257,
-    "responseSamples": 14,
+    "medianResponseHours": 329,
+    "responseSamples": 12,
     "hasCI": true,
     "hasTests": false
   },
   "lightninglabs/wavelength": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": 0,
-    "responseSamples": 14,
+    "responseSamples": 11,
     "hasCI": true,
     "hasTests": false
   },
   "luuuc/sense": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 19,
     "outsiderMergeRate": 0.3684210526315789,
     "mergedCount": 7,
@@ -11418,7 +11418,7 @@
     "hasTests": true
   },
   "kernelshard/expose": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 1,
     "outsiderMergeRate": 1,
     "mergedCount": 1,
@@ -11429,10 +11429,10 @@
     "hasTests": false
   },
   "apache/fluss": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 0.9,
-    "mergedCount": 9,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 3,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -11462,23 +11462,23 @@
     "hasTests": false
   },
   "slaurent22/hk-split-maker": {
-    "computedAt": "2026-11-28T11:39:16.933Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.8666666666666667,
-    "mergedCount": 13,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.8,
+    "mergedCount": 8,
     "rottingPRs": 0,
     "medianResponseHours": 3,
-    "responseSamples": 23,
+    "responseSamples": 21,
     "hasCI": true,
     "hasTests": true
   },
   "Scottcjn/rustchain-bounties": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 15,
-    "outsiderMergeRate": 0,
-    "mergedCount": 0,
+    "outsiderMergeRate": 0.06666666666666667,
+    "mergedCount": 1,
     "rottingPRs": 0,
-    "medianResponseHours": 154,
+    "medianResponseHours": 25,
     "responseSamples": 12,
     "hasCI": true,
     "hasTests": true
@@ -11517,18 +11517,18 @@
     "hasTests": true
   },
   "JakeStanger/ironbar": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 18,
-    "outsiderMergeRate": 0.9444444444444444,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 19,
+    "outsiderMergeRate": 0.8947368421052632,
     "mergedCount": 17,
     "rottingPRs": 0,
-    "medianResponseHours": 2,
-    "responseSamples": 16,
+    "medianResponseHours": 4,
+    "responseSamples": 17,
     "hasCI": true,
     "hasTests": false
   },
   "symgraph/GhidrAssistMCP": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 23,
     "outsiderMergeRate": 0.8695652173913043,
     "mergedCount": 20,
@@ -11594,13 +11594,13 @@
     "hasTests": false
   },
   "datazip-inc/olake-go": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 9,
-    "responseSamples": 12,
+    "medianResponseHours": 8,
+    "responseSamples": 17,
     "hasCI": true,
     "hasTests": true
   },
@@ -11627,7 +11627,7 @@
     "hasTests": false
   },
   "MDAnalysis/UserGuide": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 12,
     "outsiderMergeRate": 0.8333333333333334,
     "mergedCount": 10,
@@ -11660,29 +11660,29 @@
     "hasTests": false
   },
   "VeryGoodOpenSource/very_good_workflows": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 16,
-    "outsiderMergeRate": 0.9375,
-    "mergedCount": 15,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 18,
+    "outsiderMergeRate": 0.9444444444444444,
+    "mergedCount": 17,
     "rottingPRs": 0,
-    "medianResponseHours": 31,
-    "responseSamples": 8,
+    "medianResponseHours": 61,
+    "responseSamples": 10,
     "hasCI": true,
     "hasTests": true
   },
   "VocaHQ/vocalinux": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 4,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 3,
     "outsiderMergeRate": 1,
-    "mergedCount": 4,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 63,
-    "responseSamples": 8,
+    "medianResponseHours": 49,
+    "responseSamples": 7,
     "hasCI": true,
     "hasTests": true
   },
   "mind-inria/mri-nufft": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 6,
     "outsiderMergeRate": 0.8333333333333334,
     "mergedCount": 5,
@@ -11693,9 +11693,9 @@
     "hasTests": true
   },
   "RhinoSecurityLabs/cloudgoat": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 22,
-    "outsiderMergeRate": 0.09090909090909091,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 21,
+    "outsiderMergeRate": 0.09523809523809523,
     "mergedCount": 2,
     "rottingPRs": 3,
     "medianResponseHours": null,
@@ -11715,10 +11715,10 @@
     "hasTests": false
   },
   "omarluq/cc-relay": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 23,
-    "outsiderMergeRate": 0.9565217391304348,
-    "mergedCount": 22,
+    "outsiderMergeRate": 1,
+    "mergedCount": 23,
     "rottingPRs": 0,
     "medianResponseHours": 65,
     "responseSamples": 6,
@@ -11726,18 +11726,18 @@
     "hasTests": false
   },
   "strowk/mcp-k8s-go": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 22,
     "outsiderMergeRate": 0.8181818181818182,
     "mergedCount": 18,
     "rottingPRs": 0,
-    "medianResponseHours": 48,
-    "responseSamples": 23,
+    "medianResponseHours": 42,
+    "responseSamples": 22,
     "hasCI": true,
     "hasTests": false
   },
   "lordmathis/llamactl": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 15,
     "outsiderMergeRate": 0.9333333333333333,
     "mergedCount": 14,
@@ -11748,13 +11748,13 @@
     "hasTests": false
   },
   "0xfurai/peekaping": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 4,
     "outsiderMergeRate": 1,
-    "mergedCount": 6,
+    "mergedCount": 4,
     "rottingPRs": 0,
-    "medianResponseHours": 2610,
-    "responseSamples": 8,
+    "medianResponseHours": 2976,
+    "responseSamples": 7,
     "hasCI": true,
     "hasTests": false
   },
@@ -11770,13 +11770,13 @@
     "hasTests": true
   },
   "PlasmaFAIR/fortitude": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 9,
     "outsiderMergeRate": 1,
     "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": 11,
-    "responseSamples": 21,
+    "medianResponseHours": 10,
+    "responseSamples": 20,
     "hasCI": true,
     "hasTests": false
   },
@@ -11792,13 +11792,13 @@
     "hasTests": false
   },
   "awslabs/palace": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 3,
-    "outsiderMergeRate": 1,
-    "mergedCount": 3,
+    "outsiderMergeRate": 0.6666666666666666,
+    "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 5,
-    "responseSamples": 9,
+    "medianResponseHours": 14,
+    "responseSamples": 11,
     "hasCI": true,
     "hasTests": true
   },
@@ -11825,7 +11825,7 @@
     "hasTests": false
   },
   "AOSSIE-Org/Perspective": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 3,
     "outsiderMergeRate": 0.3333333333333333,
     "mergedCount": 1,
@@ -11924,9 +11924,9 @@
     "hasTests": false
   },
   "virtualgenius/contextflow": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 4,
-    "outsiderMergeRate": 0.5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 5,
+    "outsiderMergeRate": 0.4,
     "mergedCount": 2,
     "rottingPRs": 1,
     "medianResponseHours": null,
@@ -11957,7 +11957,7 @@
     "hasTests": false
   },
   "LeoBlackMT/osumania_map_analyser": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 2,
     "outsiderMergeRate": 1,
     "mergedCount": 2,
@@ -11968,18 +11968,18 @@
     "hasTests": false
   },
   "istupakov/onnx-asr": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 11,
-    "outsiderMergeRate": 0.45454545454545453,
-    "mergedCount": 5,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 0.2857142857142857,
+    "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 98,
-    "responseSamples": 9,
+    "medianResponseHours": 36,
+    "responseSamples": 10,
     "hasCI": true,
     "hasTests": true
   },
   "Scottcjn/grazer-skill": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 16,
     "outsiderMergeRate": 0.8125,
     "mergedCount": 13,
@@ -11990,10 +11990,10 @@
     "hasTests": true
   },
   "strukturag/nextcloud-spreed-signaling": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 17,
-    "outsiderMergeRate": 0.9411764705882353,
-    "mergedCount": 16,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 5,
+    "outsiderMergeRate": 1,
+    "mergedCount": 5,
     "rottingPRs": 0,
     "medianResponseHours": 12,
     "responseSamples": 15,
@@ -12012,13 +12012,13 @@
     "hasTests": false
   },
   "mcpjungle/MCPJungle": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 0.5,
-    "mergedCount": 3,
-    "rottingPRs": 4,
-    "medianResponseHours": 662,
-    "responseSamples": 6,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 5,
+    "outsiderMergeRate": 0.4,
+    "mergedCount": 2,
+    "rottingPRs": 3,
+    "medianResponseHours": 366,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": false
   },
@@ -12034,21 +12034,21 @@
     "hasTests": false
   },
   "devops-thiago/ThrillhouseBot": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 0.5714285714285714,
-    "mergedCount": 4,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 2,
+    "outsiderMergeRate": 1,
+    "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 15,
-    "responseSamples": 12,
+    "medianResponseHours": 9,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": false
   },
   "selfpatch/ros2_medkit": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
     "outsiderMergeRate": 1,
-    "mergedCount": 8,
+    "mergedCount": 9,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 2,
@@ -12056,13 +12056,13 @@
     "hasTests": false
   },
   "PixiEditor/PixiEditor": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 3,
     "outsiderMergeRate": 1,
     "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 4,
-    "responseSamples": 6,
+    "medianResponseHours": 7,
+    "responseSamples": 7,
     "hasCI": true,
     "hasTests": true
   },
@@ -12078,21 +12078,21 @@
     "hasTests": false
   },
   "redhat-developer/vscode-extension-tester": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 4,
-    "outsiderMergeRate": 1,
-    "mergedCount": 4,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 0.6666666666666666,
+    "mergedCount": 6,
     "rottingPRs": 0,
-    "medianResponseHours": 12,
-    "responseSamples": 3,
+    "medianResponseHours": null,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": true
   },
   "inveniosoftware/invenio-app-rdm": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.9333333333333333,
-    "mergedCount": 14,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 13,
+    "outsiderMergeRate": 0.8461538461538461,
+    "mergedCount": 11,
     "rottingPRs": 0,
     "medianResponseHours": 61,
     "responseSamples": 5,
@@ -12155,7 +12155,7 @@
     "hasTests": true
   },
   "Circuit2TikZ/CircuiTikZ-Designer": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 25,
     "outsiderMergeRate": 1,
     "mergedCount": 25,
@@ -12163,10 +12163,10 @@
     "medianResponseHours": null,
     "responseSamples": 0,
     "hasCI": true,
-    "hasTests": false
+    "hasTests": true
   },
   "prozilla-os/ProzillaOS": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 16,
     "outsiderMergeRate": 0.6875,
     "mergedCount": 11,
@@ -12177,10 +12177,10 @@
     "hasTests": false
   },
   "wso2/oxygen-ui": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 15,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 14,
     "outsiderMergeRate": 1,
-    "mergedCount": 15,
+    "mergedCount": 14,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 2,
@@ -12188,19 +12188,19 @@
     "hasTests": false
   },
   "OpenEnergyDashboard/OED": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 11,
     "outsiderMergeRate": 0.9090909090909091,
     "mergedCount": 10,
     "rottingPRs": 1,
-    "medianResponseHours": 50,
-    "responseSamples": 24,
+    "medianResponseHours": 52,
+    "responseSamples": 25,
     "hasCI": true,
     "hasTests": false
   },
   "aden-hive/hive": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 14,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
     "outsiderMergeRate": 0,
     "mergedCount": 0,
     "rottingPRs": 0,
@@ -12210,20 +12210,20 @@
     "hasTests": false
   },
   "LMCache/LMCache": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 3,
-    "outsiderMergeRate": 0,
-    "mergedCount": 0,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 1,
+    "mergedCount": 1,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 2,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": true
   },
   "dylanljones/pyrekordbox": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 17,
-    "outsiderMergeRate": 0.8235294117647058,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 18,
+    "outsiderMergeRate": 0.7777777777777778,
     "mergedCount": 14,
     "rottingPRs": 1,
     "medianResponseHours": 814,
@@ -12243,9 +12243,9 @@
     "hasTests": true
   },
   "zalando/postgres-operator": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 0.8571428571428571,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 1,
     "mergedCount": 6,
     "rottingPRs": 0,
     "medianResponseHours": 25,
@@ -12254,51 +12254,51 @@
     "hasTests": false
   },
   "orion-belt-dev/orion-belt": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 10,
-    "outsiderMergeRate": 0.3,
-    "mergedCount": 3,
+    "outsiderMergeRate": 1,
+    "mergedCount": 10,
     "rottingPRs": 0,
-    "medianResponseHours": 7,
-    "responseSamples": 4,
+    "medianResponseHours": 12,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": false
   },
   "kornia/kornia-rs": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 4,
-    "outsiderMergeRate": 1,
-    "mergedCount": 4,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 0,
+    "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": 1,
-    "responseSamples": 13,
+    "responseSamples": 6,
     "hasCI": true,
     "hasTests": true
   },
   "pyrefly-org/pyrefly": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 11,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 3,
     "outsiderMergeRate": 0,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 10,
-    "responseSamples": 3,
+    "medianResponseHours": null,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": true
   },
   "featrs/featrs": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 21,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 3,
     "outsiderMergeRate": 1,
-    "mergedCount": 21,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 20,
-    "responseSamples": 7,
+    "medianResponseHours": null,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": true
   },
   "inotify-tools/inotify-tools": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-12T18:00:00.185Z",
     "outsiderPRs": 23,
     "outsiderMergeRate": 0.6086956521739131,
     "mergedCount": 14,
@@ -12309,21 +12309,21 @@
     "hasTests": false
   },
   "kmolan/multicalc-rust": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 8,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
     "outsiderMergeRate": 1,
-    "mergedCount": 8,
+    "mergedCount": 10,
     "rottingPRs": 0,
-    "medianResponseHours": 61,
-    "responseSamples": 6,
+    "medianResponseHours": 54,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": false
   },
   "wanderdev0/OpenTagViewer": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 7,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 9,
     "outsiderMergeRate": 1,
-    "mergedCount": 7,
+    "mergedCount": 9,
     "rottingPRs": 0,
     "medianResponseHours": 67,
     "responseSamples": 17,
@@ -12331,13 +12331,13 @@
     "hasTests": false
   },
   "bazel-contrib/rules_jvm_external": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 4,
-    "outsiderMergeRate": 1,
-    "mergedCount": 4,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.9,
+    "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": 688,
-    "responseSamples": 15,
+    "medianResponseHours": 585,
+    "responseSamples": 12,
     "hasCI": true,
     "hasTests": true
   },
@@ -12353,10 +12353,10 @@
     "hasTests": false
   },
   "CarbonPHP/carbon": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 18,
-    "outsiderMergeRate": 0.8888888888888888,
-    "mergedCount": 16,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 21,
+    "outsiderMergeRate": 0.8571428571428571,
+    "mergedCount": 18,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -12364,14 +12364,14 @@
     "hasTests": true
   },
   "push-in/pam-whatsapp-web": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
-    "outsiderPRs": 4,
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 14,
     "outsiderMergeRate": 1,
-    "mergedCount": 4,
+    "mergedCount": 14,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
-    "hasCI": false,
+    "hasCI": true,
     "hasTests": true
   },
   "djangonaut-space/wagtail-indymeet": {
@@ -12602,6 +12602,39 @@
     "rottingPRs": 0,
     "medianResponseHours": 434,
     "responseSamples": 10,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "activist-org/activist": {
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 13,
+    "outsiderMergeRate": 1,
+    "mergedCount": 13,
+    "rottingPRs": 0,
+    "medianResponseHours": 5,
+    "responseSamples": 24,
+    "hasCI": true,
+    "hasTests": false
+  },
+  "p2r3/convert": {
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 22,
+    "outsiderMergeRate": 0.5909090909090909,
+    "mergedCount": 13,
+    "rottingPRs": 0,
+    "medianResponseHours": 8,
+    "responseSamples": 30,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "hovancik/stretchly": {
+    "computedAt": "2026-12-12T18:00:00.185Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 0.7142857142857143,
+    "mergedCount": 5,
+    "rottingPRs": 0,
+    "medianResponseHours": 148,
+    "responseSamples": 22,
     "hasCI": true,
     "hasTests": true
   }
