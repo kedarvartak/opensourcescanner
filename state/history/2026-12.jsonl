@@ -429,3 +429,10 @@
 {"ts":1796925761,"k":"dylanljones/pyrekordbox#197","e":"dropped","why":"not_in_board"}
 {"ts":1796955490,"k":"nicolastakashi/prom-analytics-proxy#541","e":"dropped","why":"closed"}
 {"ts":1796955490,"k":"nodejs/doc-kit#529","e":"dropped","why":"takeability: soft-claimed by SoumaCloud 0d ago"}
+{"ts":1797041207,"k":"langmail/caldav-mcp#5","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797041207,"k":"kestra-io/kestra#14229","e":"dropped","why":"takeability: assigned"}
+{"ts":1797041207,"k":"Myriad-Dreamin/tinymist#2044","e":"dropped","why":"takeability: merged linked PR (stale)"}
+{"ts":1797041207,"k":"UniClipboard/UniClipboard#684","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797041207,"k":"spcl/serverless-benchmarks#289","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797041207,"k":"code4recovery/12-step-meeting-list#2063","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797041207,"k":"open-feature/python-sdk#511","e":"dropped","why":"relevance: 18mo old and quiet"}
