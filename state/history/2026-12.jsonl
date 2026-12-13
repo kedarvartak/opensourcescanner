@@ -515,3 +515,6 @@
 {"ts":1797098400,"k":"RMC-14/RMC-14#10012","e":"dropped","why":"not_in_board"}
 {"ts":1797098400,"k":"aws/graph-explorer#1188","e":"dropped","why":"not_in_board"}
 {"ts":1797098400,"k":"CarbonPHP/carbon#171","e":"dropped","why":"not_in_board"}
+{"ts":1797123065,"k":"podman-desktop/podman-desktop#12925","e":"dropped","why":"relevance: 18mo old and quiet"}
+{"ts":1797123065,"k":"unoplatform/uno#24690","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797123065,"k":"redhat-developer/vscode-extension-tester#2030","e":"dropped","why":"takeability: open linked PR"}
