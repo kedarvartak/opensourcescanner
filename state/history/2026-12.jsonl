@@ -518,3 +518,37 @@
 {"ts":1797123065,"k":"podman-desktop/podman-desktop#12925","e":"dropped","why":"relevance: 18mo old and quiet"}
 {"ts":1797123065,"k":"unoplatform/uno#24690","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1797123065,"k":"redhat-developer/vscode-extension-tester#2030","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797182369,"k":"nextcloud/server#65087","e":"listed","sc":92}
+{"ts":1797182369,"k":"gems-uff/sapos#669","e":"listed","sc":81}
+{"ts":1797182369,"k":"FreeCAD/FreeCAD#31162","e":"listed","sc":73}
+{"ts":1797182369,"k":"LibreSign/libresign#9873","e":"listed","sc":72}
+{"ts":1797182369,"k":"LibreSign/libresign#9872","e":"listed","sc":72}
+{"ts":1797182369,"k":"gems-uff/sapos#600","e":"listed","sc":67}
+{"ts":1797182369,"k":"LibreSign/libresign#9866","e":"listed","sc":67}
+{"ts":1797182369,"k":"unoplatform/uno#24920","e":"listed","sc":67}
+{"ts":1797182369,"k":"cboard-org/cboard#1954","e":"listed","sc":67}
+{"ts":1797182369,"k":"LibreSign/libresign#9863","e":"listed","sc":66}
+{"ts":1797182369,"k":"SableClient/Sable-Legacy#361","e":"listed","sc":62}
+{"ts":1797182369,"k":"mi6/ic-ui-kit#4228","e":"listed","sc":57}
+{"ts":1797182369,"k":"nextcloud/server#66473","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"codeforboston/maple#1955","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"podman-desktop/podman-desktop#12925","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"aethersdr/AetherSDR#5012","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"symfony/symfony#64506","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"FreeCAD/FreeCAD#30833","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"grafana/gcx#637","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"backstage/community-plugins#6409","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"LeoBlackMT/osumania_map_analyser#28","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"Overload-Technologies/Overload#858","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"rancher/k3k#561","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"tursodatabase/turso#5361","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"unoplatform/uno#24690","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"redhat-developer/vscode-extension-tester#2030","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"velox-foundation/velox#14914","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"near/mpc#3032","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"istupakov/onnx-asr#99","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"ilia-sokolov/OfficeAgent.NET#25","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"velox-foundation/velox#15467","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"ilia-sokolov/OfficeAgent.NET#21","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"ilia-sokolov/OfficeAgent.NET#20","e":"dropped","why":"not_in_board"}
+{"ts":1797182369,"k":"ilia-sokolov/OfficeAgent.NET#19","e":"dropped","why":"not_in_board"}
