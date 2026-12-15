@@ -3,13 +3,12 @@
   "generatedAt": "2026-12-13T17:19:29.840Z",
   "nextRefreshAt": "2026-12-14T17:19:29.840Z",
   "counts": {
-    "issues": 363,
+    "issues": 357,
     "repos": 250,
     "languages": 10
   },
   "todaysPicks": [
     "p2r3/convert#429",
-    "FreeCAD/FreeCAD#28272",
     "MerginMaps/mobile#4665",
     "zen-browser/desktop#11595",
     "VeryGoodOpenSource/very_good_workflows#407",
@@ -370,5 +369,5 @@
     },
     "passRate": 0.1365
   },
-  "revalidatedAt": "2026-12-14T00:29:15.543Z"
+  "revalidatedAt": "2026-12-15T06:04:06.092Z"
 }
