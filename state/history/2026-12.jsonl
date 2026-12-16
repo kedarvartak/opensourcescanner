@@ -633,3 +633,4 @@
 {"ts":1797375086,"k":"VATSIM-UK/UK-Sector-File#6327","e":"dropped","why":"not_in_board"}
 {"ts":1797375086,"k":"hydroshare/hydroshare#6302","e":"dropped","why":"not_in_board"}
 {"ts":1797375086,"k":"rancher/dashboard#16393","e":"dropped","why":"not_in_board"}
+{"ts":1797393901,"k":"graphistry/pygraphistry#2697","e":"dropped","why":"takeability: merged linked PR (stale)"}
