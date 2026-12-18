@@ -644,3 +644,7 @@
 {"ts":1797521755,"k":"AprilSylph/XKit-Rewritten#2274","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1797521755,"k":"DIGI-UW/OpenELIS-Global-2#3169","e":"dropped","why":"closed"}
 {"ts":1797521755,"k":"sgl-project/sglang#9889","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797552619,"k":"ZcashFoundation/zebra#9662","e":"dropped","why":"relevance: 18mo old and quiet"}
+{"ts":1797552619,"k":"OakLoaf/PluginUpdater#95","e":"dropped","why":"relevance: no activity in 120d"}
+{"ts":1797552619,"k":"btcpay-monero/btcpayserver-monero-plugin#46","e":"dropped","why":"relevance: 18mo old and quiet"}
+{"ts":1797552619,"k":"hiero-ledger/hiero-mirror-node#13130","e":"dropped","why":"takeability: assigned"}
