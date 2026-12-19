@@ -748,3 +748,6 @@
 {"ts":1797608079,"k":"kcp-dev/kcp#3909","e":"dropped","why":"takeability: assigned"}
 {"ts":1797608079,"k":"vortex-data/vortex#7734","e":"dropped","why":"takeability: assigned"}
 {"ts":1797608079,"k":"zitadel/zitadel#10130","e":"dropped","why":"relevance: 18mo old and quiet"}
+{"ts":1797638676,"k":"mindersec/minder#6250","e":"dropped","why":"closed"}
+{"ts":1797638676,"k":"m2lines/Samudra#573","e":"dropped","why":"closed"}
+{"ts":1797638676,"k":"sgl-project/sglang#18427","e":"dropped","why":"takeability: open linked PR"}
