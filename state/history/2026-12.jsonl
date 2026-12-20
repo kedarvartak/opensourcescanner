@@ -793,3 +793,31 @@
 {"ts":1797691889,"k":"ChurchCRM/CRM#13136","e":"dropped","why":"takeability: assigned"}
 {"ts":1797723745,"k":"nunit/nunit#5435","e":"dropped","why":"takeability: soft-claimed by Japkutija 0d ago"}
 {"ts":1797723745,"k":"DIGI-UW/OpenELIS-Global-2#2758","e":"dropped","why":"takeability: assigned"}
+{"ts":1797758186,"k":"wanderdev0/OpenTagViewer#254","e":"listed","sc":90}
+{"ts":1797758186,"k":"apache/iggy#3618","e":"listed","sc":83}
+{"ts":1797758186,"k":"ChurchCRM/CRM#9226","e":"listed","sc":78}
+{"ts":1797758186,"k":"ChurchCRM/CRM#12190","e":"listed","sc":77}
+{"ts":1797758186,"k":"volt-test/php-sdk#84","e":"listed","sc":77}
+{"ts":1797758186,"k":"UniversalRobots/Universal_Robots_Client_Library#595","e":"listed","sc":72}
+{"ts":1797758186,"k":"erpc/erpc#858","e":"listed","sc":71}
+{"ts":1797758186,"k":"near/mpc#2612","e":"listed","sc":67}
+{"ts":1797758186,"k":"publicmap/amche-atlas#189","e":"listed","sc":66}
+{"ts":1797758186,"k":"uber-go/nilaway#365","e":"listed","sc":66}
+{"ts":1797758186,"k":"caipe-io/ai-platform-engineering#1039","e":"listed","sc":65}
+{"ts":1797758186,"k":"OpenMarch/OpenMarch#811","e":"listed","sc":62}
+{"ts":1797758186,"k":"jspsych/jsPsych#3608","e":"listed","sc":62}
+{"ts":1797758186,"k":"kestra-io/kestra#18766","e":"listed","sc":61}
+{"ts":1797758186,"k":"DIGI-UW/OpenELIS-Global-2#2892","e":"listed","sc":57}
+{"ts":1797758186,"k":"keploy/keploy#3298","e":"listed","sc":57}
+{"ts":1797758186,"k":"meshery-extensions/shape-builder#76","e":"listed","sc":57}
+{"ts":1797758186,"k":"nunit/nunit#5435","e":"dropped","why":"not_in_board"}
+{"ts":1797758186,"k":"ChurchCRM/CRM#13140","e":"dropped","why":"not_in_board"}
+{"ts":1797758186,"k":"ChurchCRM/CRM#13136","e":"dropped","why":"not_in_board"}
+{"ts":1797758186,"k":"DIGI-UW/OpenELIS-Global-2#2758","e":"dropped","why":"not_in_board"}
+{"ts":1797758186,"k":"SynthstromAudible/DelugeFirmware#4812","e":"dropped","why":"not_in_board"}
+{"ts":1797758186,"k":"ArcadeMakerSources/ArcadeMaker#29","e":"dropped","why":"not_in_board"}
+{"ts":1797758186,"k":"ArcadeMakerSources/ArcadeMaker#40","e":"dropped","why":"not_in_board"}
+{"ts":1797758186,"k":"LibreSign/libresign#9866","e":"dropped","why":"not_in_board"}
+{"ts":1797758186,"k":"0xfurai/peekaping#235","e":"dropped","why":"not_in_board"}
+{"ts":1797758186,"k":"apache/iceberg-rust#1780","e":"dropped","why":"not_in_board"}
+{"ts":1797758186,"k":"docker/model-runner#613","e":"dropped","why":"not_in_board"}
