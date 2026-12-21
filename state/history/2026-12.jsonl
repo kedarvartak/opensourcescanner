@@ -823,3 +823,6 @@
 {"ts":1797758186,"k":"docker/model-runner#613","e":"dropped","why":"not_in_board"}
 {"ts":1797778864,"k":"DIGI-UW/OpenELIS-Global-2#3227","e":"dropped","why":"takeability: soft-claimed by ShauryaBisht 0d ago"}
 {"ts":1797778864,"k":"prozilla-os/ProzillaOS#31","e":"dropped","why":"closed"}
+{"ts":1797811780,"k":"TYPO3-Solr/ext-solr#4867","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797811780,"k":"Circuit2TikZ/CircuiTikZ-Designer#58","e":"dropped","why":"takeability: merged linked PR (stale)"}
+{"ts":1797811780,"k":"Myriad-Dreamin/tinymist#2059","e":"dropped","why":"relevance: no activity in 120d"}
