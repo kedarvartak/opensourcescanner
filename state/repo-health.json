@@ -473,13 +473,13 @@
     "hasTests": false
   },
   "Kuadrant/kuadrant-operator": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
-    "outsiderPRs": 18,
-    "outsiderMergeRate": 0.8333333333333334,
-    "mergedCount": 15,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 20,
+    "outsiderMergeRate": 0.8,
+    "mergedCount": 16,
     "rottingPRs": 0,
-    "medianResponseHours": 15,
-    "responseSamples": 5,
+    "medianResponseHours": null,
+    "responseSamples": 2,
     "hasCI": true,
     "hasTests": true
   },
@@ -913,13 +913,13 @@
     "hasTests": false
   },
   "apache/iceberg": {
-    "computedAt": "2026-10-06T10:07:19.525Z",
-    "outsiderPRs": 3,
-    "outsiderMergeRate": 0.3333333333333333,
-    "mergedCount": 1,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
-    "responseSamples": 5,
+    "medianResponseHours": null,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": false
   },
@@ -1144,13 +1144,13 @@
     "hasTests": false
   },
   "OpenDreamProject/OpenDream": {
-    "computedAt": "2026-08-14T20:00:12.543Z",
-    "outsiderPRs": 9,
-    "outsiderMergeRate": 1,
-    "mergedCount": 9,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 12,
+    "outsiderMergeRate": 0.9166666666666666,
+    "mergedCount": 11,
     "rottingPRs": 0,
-    "medianResponseHours": 6,
-    "responseSamples": 11,
+    "medianResponseHours": 5,
+    "responseSamples": 6,
     "hasCI": true,
     "hasTests": false
   },
@@ -1166,13 +1166,13 @@
     "hasTests": true
   },
   "manyfold3d/manyfold": {
-    "computedAt": "2026-12-12T18:00:00.185Z",
-    "outsiderPRs": 11,
-    "outsiderMergeRate": 0.9090909090909091,
-    "mergedCount": 10,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 1,
+    "mergedCount": 9,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 1,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": false
   },
@@ -2816,13 +2816,13 @@
     "hasTests": true
   },
   "hackforla/tdm-calculator": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
-    "outsiderPRs": 8,
-    "outsiderMergeRate": 0.875,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 1,
     "mergedCount": 7,
     "rottingPRs": 0,
-    "medianResponseHours": 121,
-    "responseSamples": 14,
+    "medianResponseHours": null,
+    "responseSamples": 2,
     "hasCI": true,
     "hasTests": false
   },
@@ -3454,13 +3454,13 @@
     "hasTests": false
   },
   "keploy/keploy": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
+    "computedAt": "2026-12-22T10:08:45.972Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 0,
-    "responseSamples": 6,
+    "medianResponseHours": 4,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": true
   },
@@ -4026,13 +4026,13 @@
     "hasTests": false
   },
   "hardwood-hq/hardwood": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
-    "outsiderPRs": 2,
-    "outsiderMergeRate": 1,
-    "mergedCount": 2,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 3,
     "rottingPRs": 0,
     "medianResponseHours": 3,
-    "responseSamples": 5,
+    "responseSamples": 10,
     "hasCI": true,
     "hasTests": false
   },
@@ -4609,13 +4609,13 @@
     "hasTests": true
   },
   "glpi-project/glpi": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
-    "outsiderPRs": 8,
-    "outsiderMergeRate": 0.75,
-    "mergedCount": 6,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 2,
+    "outsiderMergeRate": 0,
+    "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 1,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": true
   },
@@ -6171,13 +6171,13 @@
     "hasTests": false
   },
   "gems-uff/sapos": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
-    "outsiderPRs": 22,
-    "outsiderMergeRate": 0.8636363636363636,
-    "mergedCount": 19,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.5,
+    "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 32,
-    "responseSamples": 17,
+    "medianResponseHours": 53,
+    "responseSamples": 19,
     "hasCI": true,
     "hasTests": false
   },
@@ -6215,13 +6215,13 @@
     "hasTests": true
   },
   "WillCodeForCats/solaredge-modbus-multi": {
-    "computedAt": "2026-11-09T11:13:36.817Z",
-    "outsiderPRs": 12,
-    "outsiderMergeRate": 1,
-    "mergedCount": 12,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 11,
+    "outsiderMergeRate": 0.7272727272727273,
+    "mergedCount": 8,
     "rottingPRs": 0,
-    "medianResponseHours": 2,
-    "responseSamples": 15,
+    "medianResponseHours": 1,
+    "responseSamples": 22,
     "hasCI": true,
     "hasTests": true
   },
@@ -7612,10 +7612,10 @@
     "hasTests": false
   },
   "tensorcircuit/tensorcircuit-ng": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
+    "computedAt": "2026-12-22T10:08:45.972Z",
     "outsiderPRs": 20,
-    "outsiderMergeRate": 0.7,
-    "mergedCount": 14,
+    "outsiderMergeRate": 0.65,
+    "mergedCount": 13,
     "rottingPRs": 0,
     "medianResponseHours": 30,
     "responseSamples": 33,
@@ -7656,11 +7656,11 @@
     "hasTests": false
   },
   "refinedmods/refinedstorage2": {
-    "computedAt": "2026-09-12T07:58:40.439Z",
-    "outsiderPRs": 25,
-    "outsiderMergeRate": 0.92,
-    "mergedCount": 23,
-    "rottingPRs": 0,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 23,
+    "outsiderMergeRate": 0.6521739130434783,
+    "mergedCount": 15,
+    "rottingPRs": 2,
     "medianResponseHours": null,
     "responseSamples": 0,
     "hasCI": true,
@@ -8536,13 +8536,13 @@
     "hasTests": false
   },
   "relytcloud/pg_ducklake": {
-    "computedAt": "2026-09-24T08:30:38.239Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 0.9,
-    "mergedCount": 9,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 19,
-    "responseSamples": 19,
+    "medianResponseHours": 28,
+    "responseSamples": 14,
     "hasCI": true,
     "hasTests": false
   },
@@ -9900,13 +9900,13 @@
     "hasTests": true
   },
   "valeriansaliou/sonic": {
-    "computedAt": "2026-12-12T18:00:00.185Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 0.8,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 11,
+    "outsiderMergeRate": 0.7272727272727273,
     "mergedCount": 8,
     "rottingPRs": 0,
     "medianResponseHours": 0,
-    "responseSamples": 27,
+    "responseSamples": 28,
     "hasCI": true,
     "hasTests": false
   },
@@ -10461,13 +10461,13 @@
     "hasTests": true
   },
   "maximilian467/Developer-Island": {
-    "computedAt": "2026-10-21T08:42:41.248Z",
-    "outsiderPRs": 3,
-    "outsiderMergeRate": 0.3333333333333333,
-    "mergedCount": 1,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 14,
+    "outsiderMergeRate": 0.21428571428571427,
+    "mergedCount": 3,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 1,
+    "responseSamples": 2,
     "hasCI": true,
     "hasTests": true
   },
@@ -11616,13 +11616,13 @@
     "hasTests": true
   },
   "rubyforgood/casa": {
-    "computedAt": "2026-11-27T12:06:40.826Z",
-    "outsiderPRs": 2,
-    "outsiderMergeRate": 0.5,
-    "mergedCount": 1,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.9,
+    "mergedCount": 9,
     "rottingPRs": 0,
-    "medianResponseHours": 54,
-    "responseSamples": 5,
+    "medianResponseHours": 2,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": false
   },
@@ -12386,21 +12386,21 @@
     "hasTests": true
   },
   "mozilla-ai/cq": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
-    "outsiderPRs": 5,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 17,
     "outsiderMergeRate": 1,
-    "mergedCount": 5,
+    "mergedCount": 17,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 2,
+    "medianResponseHours": 15,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": false
   },
   "velox-foundation/velox": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
-    "mergedCount": 0,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 1,
+    "mergedCount": 4,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 1,
@@ -12595,13 +12595,13 @@
     "hasTests": false
   },
   "shikijs/shiki": {
-    "computedAt": "2026-12-10T18:02:41.367Z",
-    "outsiderPRs": 8,
-    "outsiderMergeRate": 1,
-    "mergedCount": 8,
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 12,
+    "outsiderMergeRate": 0.9166666666666666,
+    "mergedCount": 11,
     "rottingPRs": 0,
-    "medianResponseHours": 434,
-    "responseSamples": 10,
+    "medianResponseHours": 183,
+    "responseSamples": 12,
     "hasCI": true,
     "hasTests": true
   },
@@ -12639,7 +12639,7 @@
     "hasTests": true
   },
   "SableClient/Sable-Legacy": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
+    "computedAt": "2026-12-22T10:08:45.972Z",
     "outsiderPRs": 22,
     "outsiderMergeRate": 0,
     "mergedCount": 0,
@@ -12954,6 +12954,83 @@
     "rottingPRs": 0,
     "medianResponseHours": 45,
     "responseSamples": 7,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "nanocoai/nanoclaw": {
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 0.14285714285714285,
+    "mergedCount": 1,
+    "rottingPRs": 0,
+    "medianResponseHours": 98,
+    "responseSamples": 6,
+    "hasCI": true,
+    "hasTests": false
+  },
+  "developmentseed/async-geotiff": {
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 16,
+    "outsiderMergeRate": 0.9375,
+    "mergedCount": 15,
+    "rottingPRs": 1,
+    "medianResponseHours": 9,
+    "responseSamples": 16,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "ParamThakkar123/simulusion": {
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 1,
+    "mergedCount": 3,
+    "rottingPRs": 0,
+    "medianResponseHours": 4092,
+    "responseSamples": 9,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "anonfaded/FadCam": {
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.25,
+    "mergedCount": 1,
+    "rottingPRs": 0,
+    "medianResponseHours": 7,
+    "responseSamples": 17,
+    "hasCI": true,
+    "hasTests": false
+  },
+  "G4SBO/PatchLight": {
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 1,
+    "mergedCount": 3,
+    "rottingPRs": 0,
+    "medianResponseHours": null,
+    "responseSamples": 2,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "lalabase/lalabase": {
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 25,
+    "outsiderMergeRate": 1,
+    "mergedCount": 25,
+    "rottingPRs": 0,
+    "medianResponseHours": null,
+    "responseSamples": 0,
+    "hasCI": true,
+    "hasTests": false
+  },
+  "crazy-goat/rabbit-stream": {
+    "computedAt": "2026-12-22T10:08:45.972Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 1,
+    "mergedCount": 1,
+    "rottingPRs": 0,
+    "medianResponseHours": 24,
+    "responseSamples": 11,
     "hasCI": true,
     "hasTests": true
   }
