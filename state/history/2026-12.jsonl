@@ -911,3 +911,8 @@
 {"ts":1797934125,"k":"DeltaV-Station/Delta-v#6516","e":"dropped","why":"not_in_board"}
 {"ts":1797934125,"k":"antgroup/YASA-Engine#57","e":"dropped","why":"not_in_board"}
 {"ts":1797934125,"k":"cms-patatrack/CLUEstering#581","e":"dropped","why":"not_in_board"}
+{"ts":1797956884,"k":"ChurchCRM/CRM#14027","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797956884,"k":"glific/glific-frontend#3476","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797956884,"k":"glific/glific-frontend#3444","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1797956884,"k":"medic/cht-core#10545","e":"dropped","why":"takeability: soft-claimed by AdityaxDeore 0d ago"}
+{"ts":1797956884,"k":"DIGI-UW/OpenELIS-Global-2#2892","e":"dropped","why":"takeability: soft-claimed by deepak5671 0d ago"}
