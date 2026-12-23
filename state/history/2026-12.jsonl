@@ -919,3 +919,28 @@
 {"ts":1797987570,"k":"duckdb/duckdb-rs#679","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1797987570,"k":"ferriskey/ferriskey#933","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1797987570,"k":"GraphiteEditor/Graphite#2807","e":"dropped","why":"relevance: 18mo old and quiet"}
+{"ts":1798019467,"k":"Berserk-hub150/moodle-ai-skill-navigator#241","e":"listed","sc":87}
+{"ts":1798019467,"k":"Vorckea/yfinance-service#74","e":"listed","sc":82}
+{"ts":1798019467,"k":"ChurchCRM/CRM#12190","e":"listed","sc":77}
+{"ts":1798019467,"k":"kestra-io/kestra#21118","e":"listed","sc":72}
+{"ts":1798019467,"k":"apache/iceberg#16493","e":"listed","sc":67}
+{"ts":1798019467,"k":"dmarc-analyzer-net/DmarcAnalyzerApp#235","e":"listed","sc":66}
+{"ts":1798019467,"k":"webkom/lego-webapp#6096","e":"listed","sc":62}
+{"ts":1798019467,"k":"clastix/kamaji#1238","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"redhat-et/ripwire#146","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"duckdb/duckdb-rs#679","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"writerslogic/warm#10","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"ferriskey/ferriskey#933","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"relytcloud/pg_ducklake#273","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"ChurchCRM/CRM#14027","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"google/xls#4162","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"lalabase/lalabase#508","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"thunder-engine/thunder#1223","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"GraphiteEditor/Graphite#2807","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"LittleBigRefresh/Refresh#1104","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"OpenMarch/OpenMarch#566","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"glific/glific-frontend#3476","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"glific/glific-frontend#3444","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"OpenMarch/OpenMarch#811","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"medic/cht-core#10545","e":"dropped","why":"not_in_board"}
+{"ts":1798019467,"k":"DIGI-UW/OpenELIS-Global-2#2892","e":"dropped","why":"not_in_board"}
