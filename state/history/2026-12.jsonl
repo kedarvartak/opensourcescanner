@@ -944,3 +944,6 @@
 {"ts":1798019467,"k":"OpenMarch/OpenMarch#811","e":"dropped","why":"not_in_board"}
 {"ts":1798019467,"k":"medic/cht-core#10545","e":"dropped","why":"not_in_board"}
 {"ts":1798019467,"k":"DIGI-UW/OpenELIS-Global-2#2892","e":"dropped","why":"not_in_board"}
+{"ts":1798042554,"k":"Berserk-hub150/moodle-ai-skill-navigator#241","e":"dropped","why":"takeability: assigned"}
+{"ts":1798042554,"k":"hexlet-volunteers/hexlet-sicp#2102","e":"dropped","why":"takeability: merged linked PR (stale)"}
+{"ts":1798042554,"k":"shikijs/shiki#1074","e":"dropped","why":"takeability: open linked PR"}
