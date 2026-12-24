@@ -2013,13 +2013,13 @@
     "hasTests": false
   },
   "super-productivity/super-productivity": {
-    "computedAt": "2026-09-18T08:17:59.170Z",
+    "computedAt": "2026-12-24T10:06:10.685Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 0,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": false
   },
@@ -13053,6 +13053,39 @@
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
+    "hasCI": true,
+    "hasTests": false
+  },
+  "azukds/tubular": {
+    "computedAt": "2026-12-24T10:06:10.685Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 0.9333333333333333,
+    "mergedCount": 14,
+    "rottingPRs": 0,
+    "medianResponseHours": null,
+    "responseSamples": 0,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "databricks/databricks-sql-python": {
+    "computedAt": "2026-12-24T10:06:10.685Z",
+    "outsiderPRs": 0,
+    "outsiderMergeRate": null,
+    "mergedCount": 0,
+    "rottingPRs": 0,
+    "medianResponseHours": 3,
+    "responseSamples": 6,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "alirux/tandem-transactional-outbox-kafka": {
+    "computedAt": "2026-12-24T10:06:10.685Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 0.8,
+    "mergedCount": 12,
+    "rottingPRs": 0,
+    "medianResponseHours": 54,
+    "responseSamples": 30,
     "hasCI": true,
     "hasTests": false
   }
