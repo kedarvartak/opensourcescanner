@@ -988,3 +988,7 @@
 {"ts":1798106770,"k":"refinedmods/refinedstorage2#1287","e":"dropped","why":"not_in_board"}
 {"ts":1798106770,"k":"openPMD/openPMD-api#1831","e":"dropped","why":"not_in_board"}
 {"ts":1798106770,"k":"genn-team/genn#752","e":"dropped","why":"not_in_board"}
+{"ts":1798128434,"k":"hexlet-volunteers/hexlet-sicp#2127","e":"dropped","why":"closed"}
+{"ts":1798128434,"k":"networkit/networkit#1499","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798128434,"k":"mind-inria/mri-nufft#365","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798128434,"k":"goharbor/harbor-cli#863","e":"dropped","why":"takeability: soft-claimed by prajyotdev530 0d ago"}
