@@ -1030,3 +1030,6 @@
 {"ts":1798193377,"k":"azukds/tubular#623","e":"dropped","why":"not_in_board"}
 {"ts":1798193377,"k":"rtk-ai/rtk#2147","e":"dropped","why":"not_in_board"}
 {"ts":1798193377,"k":"tqec/tqec#690","e":"dropped","why":"not_in_board"}
+{"ts":1798215180,"k":"ChurchCRM/CRM#13145","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798215180,"k":"apache/iceberg#15916","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798215180,"k":"marimo-team/marimo#7426","e":"dropped","why":"takeability: open linked PR"}
