@@ -997,3 +997,36 @@
 {"ts":1798160567,"k":"apache/iceberg#16493","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1798160567,"k":"cBioPortal/cbioportal#12232","e":"dropped","why":"gone"}
 {"ts":1798160567,"k":"azukds/tubular#623","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798193377,"k":"higher-kinded-j/higher-kinded-j#1125","e":"listed","sc":98}
+{"ts":1798193377,"k":"higher-kinded-j/higher-kinded-j#903","e":"listed","sc":98}
+{"ts":1798193377,"k":"mpusz/mp-units#804","e":"listed","sc":89}
+{"ts":1798193377,"k":"redhat-et/ripwire#146","e":"listed","sc":88}
+{"ts":1798193377,"k":"hexlet-volunteers/hexlet-sicp#2101","e":"listed","sc":84}
+{"ts":1798193377,"k":"nikserg/skim#3","e":"listed","sc":84}
+{"ts":1798193377,"k":"codex-team/editor.js#2988","e":"listed","sc":77}
+{"ts":1798193377,"k":"C7-Game/OpenCiv3#1051","e":"listed","sc":77}
+{"ts":1798193377,"k":"FreeCAD/FreeCAD#30833","e":"listed","sc":76}
+{"ts":1798193377,"k":"fae-industries/ffxiv-collect#148","e":"listed","sc":74}
+{"ts":1798193377,"k":"wso2/product-is#27932","e":"listed","sc":72}
+{"ts":1798193377,"k":"AprilSylph/XKit-Rewritten#2134","e":"listed","sc":68}
+{"ts":1798193377,"k":"uyuni-project/uyuni#12520","e":"listed","sc":68}
+{"ts":1798193377,"k":"uxfront-com/styleframe#15","e":"listed","sc":66}
+{"ts":1798193377,"k":"marimo-team/marimo#7426","e":"listed","sc":63}
+{"ts":1798193377,"k":"DeltaV-Station/Delta-v#6547","e":"listed","sc":61}
+{"ts":1798193377,"k":"apache/datafusion-spark#15","e":"listed","sc":56}
+{"ts":1798193377,"k":"alirux/tandem-transactional-outbox-kafka#44","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"hexlet-volunteers/hexlet-sicp#2127","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"alirux/tandem-transactional-outbox-kafka#54","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"alirux/tandem-transactional-outbox-kafka#47","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"FreeCAD/FreeCAD#31162","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"networkit/networkit#1499","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"wso2/product-is#27941","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"mind-inria/mri-nufft#365","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"goharbor/harbor-cli#863","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"cBioPortal/cbioportal#11894","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"AprilSylph/XKit-Rewritten#2069","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"apache/iceberg#16493","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"cBioPortal/cbioportal#12232","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"azukds/tubular#623","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"rtk-ai/rtk#2147","e":"dropped","why":"not_in_board"}
+{"ts":1798193377,"k":"tqec/tqec#690","e":"dropped","why":"not_in_board"}
