@@ -1038,3 +1038,46 @@
 {"ts":1798246351,"k":"ChurchCRM/CRM#12190","e":"dropped","why":"takeability: assigned"}
 {"ts":1798246351,"k":"kornia/kornia-rs#481","e":"dropped","why":"takeability: assigned"}
 {"ts":1798246351,"k":"datazip-inc/olake-go#671","e":"dropped","why":"takeability: soft-claimed by abarnaanbazhagan2727 0d ago"}
+{"ts":1798277990,"k":"nextcloud/server#60917","e":"listed","sc":91}
+{"ts":1798277990,"k":"rubyforgood/casa#7468","e":"listed","sc":80}
+{"ts":1798277990,"k":"ChurchCRM/CRM#11466","e":"listed","sc":76}
+{"ts":1798277990,"k":"ChurchCRM/CRM#12443","e":"listed","sc":76}
+{"ts":1798277990,"k":"laraxot/laravelpizza.com#587","e":"listed","sc":76}
+{"ts":1798277990,"k":"ChurchCRM/CRM#14406","e":"listed","sc":73}
+{"ts":1798277990,"k":"saleor/saleor#18341","e":"listed","sc":73}
+{"ts":1798277990,"k":"dsx-ai-factory/infra-controller#4946","e":"listed","sc":73}
+{"ts":1798277990,"k":"laraxot/laravelpizza.com#586","e":"listed","sc":72}
+{"ts":1798277990,"k":"AprilSylph/XKit-Rewritten#2069","e":"listed","sc":68}
+{"ts":1798277990,"k":"laraxot/laravelpizza.com#576","e":"listed","sc":68}
+{"ts":1798277990,"k":"SynthstromAudible/DelugeFirmware#4812","e":"listed","sc":66}
+{"ts":1798277990,"k":"ziuus/orbit-tui#10","e":"listed","sc":65}
+{"ts":1798277990,"k":"LittleBigRefresh/Refresh#1104","e":"listed","sc":65}
+{"ts":1798277990,"k":"opensearch-project/opensearch-build#5704","e":"listed","sc":63}
+{"ts":1798277990,"k":"DeltaV-Station/Delta-v#6014","e":"listed","sc":62}
+{"ts":1798277990,"k":"DeltaV-Station/Delta-v#5777","e":"listed","sc":60}
+{"ts":1798277990,"k":"Azure/LogicAppsUX#8257","e":"listed","sc":56}
+{"ts":1798277990,"k":"Azure/LogicAppsUX#8914","e":"listed","sc":56}
+{"ts":1798277990,"k":"nextcloud/server#67336","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"mpusz/mp-units#804","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"hexlet-volunteers/hexlet-sicp#2106","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"hexlet-volunteers/hexlet-sicp#2107","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"hexlet-volunteers/hexlet-sicp#2103","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"hexlet-volunteers/hexlet-sicp#2101","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"nikserg/skim#3","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"rubyforgood/casa#7304","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"ChurchCRM/CRM#13277","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"ChurchCRM/CRM#13145","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"ChurchCRM/CRM#12190","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"kornia/kornia-rs#481","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"hardwood-hq/hardwood#336","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"datazip-inc/olake-go#671","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"Jij-Inc/ommx#545","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"apache/iceberg#15916","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"AprilSylph/XKit-Rewritten#2134","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"hardwood-hq/hardwood#334","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"antropos17/Aegis#57","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"openriti-platform/openriti#3444","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"0xfurai/peekaping#238","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"marimo-team/marimo#7426","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"Inferara/inference#72","e":"dropped","why":"not_in_board"}
+{"ts":1798277990,"k":"rancher/dashboard#16393","e":"dropped","why":"not_in_board"}

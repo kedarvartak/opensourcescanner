@@ -165,7 +165,7 @@
     "hasTests": false
   },
   "antgroup/YASA-Engine": {
-    "computedAt": "2026-12-19T09:13:37.491Z",
+    "computedAt": "2026-12-26T09:39:50.557Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
@@ -4312,13 +4312,13 @@
     "hasTests": false
   },
   "SynthstromAudible/DelugeFirmware": {
-    "computedAt": "2026-12-13T17:19:30.131Z",
-    "outsiderPRs": 5,
+    "computedAt": "2026-12-26T09:39:50.557Z",
+    "outsiderPRs": 2,
     "outsiderMergeRate": 1,
-    "mergedCount": 5,
+    "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
-    "responseSamples": 6,
+    "medianResponseHours": 6,
+    "responseSamples": 10,
     "hasCI": true,
     "hasTests": true
   },
@@ -10043,10 +10043,10 @@
     "hasTests": true
   },
   "LittleBigRefresh/Refresh": {
-    "computedAt": "2026-12-18T09:23:45.603Z",
+    "computedAt": "2026-12-26T09:39:50.557Z",
     "outsiderPRs": 17,
-    "outsiderMergeRate": 1,
-    "mergedCount": 17,
+    "outsiderMergeRate": 0.7647058823529411,
+    "mergedCount": 13,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -11264,7 +11264,7 @@
     "hasTests": true
   },
   "eclipse-fastbelt/fastbelt": {
-    "computedAt": "2026-12-19T09:13:37.491Z",
+    "computedAt": "2026-12-26T09:39:50.557Z",
     "outsiderPRs": 14,
     "outsiderMergeRate": 1,
     "mergedCount": 14,
@@ -12067,7 +12067,7 @@
     "hasTests": true
   },
   "laraxot/laravelpizza.com": {
-    "computedAt": "2026-12-05T11:48:31.788Z",
+    "computedAt": "2026-12-26T09:39:50.557Z",
     "outsiderPRs": 16,
     "outsiderMergeRate": 1,
     "mergedCount": 16,
@@ -12848,29 +12848,29 @@
     "hasTests": true
   },
   "gsong/ccmcp": {
-    "computedAt": "2026-12-19T09:13:37.491Z",
-    "outsiderPRs": 13,
-    "outsiderMergeRate": 0.38461538461538464,
-    "mergedCount": 5,
-    "rottingPRs": 0,
-    "medianResponseHours": 561,
-    "responseSamples": 8,
-    "hasCI": true,
-    "hasTests": false
-  },
-  "actix/actix-extras": {
-    "computedAt": "2026-12-19T09:13:37.491Z",
-    "outsiderPRs": 5,
-    "outsiderMergeRate": 0.8,
+    "computedAt": "2026-12-26T09:39:50.557Z",
+    "outsiderPRs": 12,
+    "outsiderMergeRate": 0.3333333333333333,
     "mergedCount": 4,
     "rottingPRs": 0,
-    "medianResponseHours": 334,
+    "medianResponseHours": 202,
     "responseSamples": 10,
     "hasCI": true,
     "hasTests": false
   },
+  "actix/actix-extras": {
+    "computedAt": "2026-12-26T09:39:50.557Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.9,
+    "mergedCount": 9,
+    "rottingPRs": 0,
+    "medianResponseHours": 334,
+    "responseSamples": 12,
+    "hasCI": true,
+    "hasTests": false
+  },
   "Guepard-Corp/gfs": {
-    "computedAt": "2026-12-19T09:13:37.491Z",
+    "computedAt": "2026-12-26T09:39:50.557Z",
     "outsiderPRs": 25,
     "outsiderMergeRate": 0.96,
     "mergedCount": 24,
@@ -12892,10 +12892,10 @@
     "hasTests": true
   },
   "AixleHQ/flow": {
-    "computedAt": "2026-12-19T09:13:37.491Z",
-    "outsiderPRs": 20,
-    "outsiderMergeRate": 0.9,
-    "mergedCount": 18,
+    "computedAt": "2026-12-26T09:39:50.557Z",
+    "outsiderPRs": 8,
+    "outsiderMergeRate": 1,
+    "mergedCount": 8,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -13132,5 +13132,49 @@
     "responseSamples": 14,
     "hasCI": true,
     "hasTests": false
+  },
+  "opensearch-project/opensearch-build": {
+    "computedAt": "2026-12-26T09:39:50.557Z",
+    "outsiderPRs": 2,
+    "outsiderMergeRate": 1,
+    "mergedCount": 2,
+    "rottingPRs": 0,
+    "medianResponseHours": null,
+    "responseSamples": 2,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "saleor/saleor": {
+    "computedAt": "2026-12-26T09:39:50.557Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 0.3333333333333333,
+    "mergedCount": 1,
+    "rottingPRs": 0,
+    "medianResponseHours": 23,
+    "responseSamples": 5,
+    "hasCI": true,
+    "hasTests": false
+  },
+  "ziuus/orbit-tui": {
+    "computedAt": "2026-12-26T09:39:50.557Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 1,
+    "mergedCount": 6,
+    "rottingPRs": 0,
+    "medianResponseHours": 1338,
+    "responseSamples": 16,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "dsx-ai-factory/infra-controller": {
+    "computedAt": "2026-12-26T09:39:50.557Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 1,
+    "mergedCount": 4,
+    "rottingPRs": 0,
+    "medianResponseHours": null,
+    "responseSamples": 0,
+    "hasCI": true,
+    "hasTests": true
   }
 }
