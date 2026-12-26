@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-26T09:39:50.355Z",
   "nextRefreshAt": "2026-12-27T09:39:50.355Z",
   "counts": {
-    "issues": 356,
+    "issues": 353,
     "repos": 237,
     "languages": 10
   },
@@ -351,5 +351,6 @@
       "G6_antiFarming": 81
     },
     "passRate": 0.13
-  }
+  },
+  "revalidatedAt": "2026-12-26T15:30:07.540Z"
 }
