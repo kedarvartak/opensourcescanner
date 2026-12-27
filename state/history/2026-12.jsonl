@@ -1084,3 +1084,8 @@
 {"ts":1798299007,"k":"higher-kinded-j/higher-kinded-j#903","e":"dropped","why":"takeability: soft-claimed by samsaturn007-git 0d ago"}
 {"ts":1798299007,"k":"ChurchCRM/CRM#9226","e":"dropped","why":"takeability: assigned"}
 {"ts":1798299007,"k":"ChurchCRM/CRM#14406","e":"dropped","why":"takeability: assigned"}
+{"ts":1798330822,"k":"tensorcircuit/tensorcircuit-ng#70","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798330822,"k":"ChurchCRM/CRM#12443","e":"dropped","why":"takeability: assigned"}
+{"ts":1798330822,"k":"laraxot/laravelpizza.com#586","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798330822,"k":"GyulyVGC/sniffnet#975","e":"dropped","why":"relevance: no activity in 120d"}
+{"ts":1798330822,"k":"symgraph/GhidrAssistMCP#14","e":"dropped","why":"closed"}
