@@ -1169,3 +1169,7 @@
 {"ts":1798455952,"k":"equinor/ert#12775","e":"dropped","why":"not_in_board"}
 {"ts":1798455952,"k":"gems-uff/sapos#600","e":"dropped","why":"not_in_board"}
 {"ts":1798455952,"k":"apache/fluss#3179","e":"dropped","why":"not_in_board"}
+{"ts":1798487009,"k":"fluent/fluent-plugin-opensearch#233","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798487009,"k":"ChurchCRM/CRM#14679","e":"dropped","why":"takeability: assigned"}
+{"ts":1798487009,"k":"crazy-goat/rabbit-stream#1229","e":"dropped","why":"closed"}
+{"ts":1798487009,"k":"gsong/ccmcp#55","e":"dropped","why":"takeability: open linked PR"}
