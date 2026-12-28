@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:03:57.217Z",
+  "generatedAt": "2026-12-28T11:05:52.537Z",
   "issues": [
     {
       "k": "symfony/symfony#68435",
@@ -12,8 +12,8 @@
       "sc": 94
     },
     {
-      "k": "higher-kinded-j/higher-kinded-j#1125",
-      "fs": 1798193377,
+      "k": "XMCesari/drawpyo#84",
+      "fs": 1798455952,
       "sc": 93
     },
     {
@@ -32,13 +32,18 @@
       "sc": 91
     },
     {
-      "k": "devops-thiago/ThrillhouseBot#329",
-      "fs": 1795781200,
+      "k": "fluent/fluent-plugin-opensearch#233",
+      "fs": 1798455952,
       "sc": 90
     },
     {
       "k": "thunder-id/thunderid#2960",
       "fs": 1797585825,
+      "sc": 89
+    },
+    {
+      "k": "devops-thiago/ThrillhouseBot#329",
+      "fs": 1795781200,
       "sc": 89
     },
     {
@@ -77,6 +82,11 @@
       "sc": 86
     },
     {
+      "k": "graphistry/pygraphistry#1033",
+      "fs": 1798455952,
+      "sc": 86
+    },
+    {
       "k": "symfony/symfony#64507",
       "fs": 1797671617,
       "sc": 85
@@ -84,6 +94,11 @@
     {
       "k": "ecmwf/WeatherGenerator#514",
       "fs": 1793789174,
+      "sc": 85
+    },
+    {
+      "k": "CH-Abhinav/JNum#2",
+      "fs": 1798455952,
       "sc": 85
     },
     {
@@ -95,6 +110,16 @@
       "k": "rubyforgood/casa#7291",
       "fs": 1797934125,
       "sc": 85
+    },
+    {
+      "k": "CH-Abhinav/JNum#6",
+      "fs": 1798455952,
+      "sc": 84
+    },
+    {
+      "k": "CH-Abhinav/JNum#4",
+      "fs": 1798455952,
+      "sc": 84
     },
     {
       "k": "mozilla-ai/cq#393",
@@ -109,6 +134,11 @@
     {
       "k": "FreeCAD/FreeCAD#24567",
       "fs": 1796471311,
+      "sc": 84
+    },
+    {
+      "k": "FreeCAD/FreeCAD#29180",
+      "fs": 1798455952,
       "sc": 84
     },
     {
@@ -157,8 +187,13 @@
       "sc": 82
     },
     {
-      "k": "Vorckea/yfinance-service#74",
-      "fs": 1798019467,
+      "k": "FreeCAD/FreeCAD#24362",
+      "fs": 1798455952,
+      "sc": 82
+    },
+    {
+      "k": "FreeCAD/FreeCAD#24440",
+      "fs": 1791018679,
       "sc": 82
     },
     {
@@ -175,6 +210,11 @@
       "k": "metacall/core#864",
       "fs": 1795952789,
       "sc": 82
+    },
+    {
+      "k": "Vorckea/yfinance-service#74",
+      "fs": 1798019467,
+      "sc": 81
     },
     {
       "k": "RailtownAI/railtracks#1004",
@@ -194,21 +234,6 @@
     {
       "k": "camunda/camunda-modeler#5754",
       "fs": 1796471311,
-      "sc": 80
-    },
-    {
-      "k": "zowe/zowe-explorer-vscode#4015",
-      "fs": 1794222816,
-      "sc": 80
-    },
-    {
-      "k": "nipoppy/nipoppy#786",
-      "fs": 1797098400,
-      "sc": 80
-    },
-    {
-      "k": "prefix-dev/pixi#5651",
-      "fs": 1794393438,
       "sc": 80
     },
     {
@@ -237,23 +262,28 @@
       "sc": 80
     },
     {
-      "k": "thunder-id/thunderid#1393",
-      "fs": 1796925761,
-      "sc": 79
-    },
-    {
-      "k": "FreeCAD/FreeCAD#24440",
-      "fs": 1791018679,
-      "sc": 79
-    },
-    {
       "k": "valkey-io/valkey-glide-ruby#369",
       "fs": 1796925761,
       "sc": 79
     },
     {
+      "k": "zowe/zowe-explorer-vscode#4015",
+      "fs": 1794222816,
+      "sc": 79
+    },
+    {
+      "k": "nipoppy/nipoppy#786",
+      "fs": 1797098400,
+      "sc": 79
+    },
+    {
       "k": "PlasmaFAIR/fortitude#615",
       "fs": 1795173389,
+      "sc": 79
+    },
+    {
+      "k": "prefix-dev/pixi#5651",
+      "fs": 1794393438,
       "sc": 79
     },
     {
@@ -272,28 +302,13 @@
       "sc": 79
     },
     {
-      "k": "OpenRailAssociation/netzgrafik-editor-frontend#1612",
-      "fs": 1796925761,
-      "sc": 79
-    },
-    {
       "k": "ecmwf/WeatherGenerator#1598",
       "fs": 1793789174,
       "sc": 78
     },
     {
-      "k": "thunder-id/thunderid#3488",
-      "fs": 1797934125,
-      "sc": 78
-    },
-    {
-      "k": "FreeCAD/FreeCAD#28578",
-      "fs": 1797375086,
-      "sc": 78
-    },
-    {
-      "k": "FreeCAD/FreeCAD#31162",
-      "fs": 1798365837,
+      "k": "thunder-id/thunderid#1393",
+      "fs": 1796925761,
       "sc": 78
     },
     {
@@ -347,23 +362,28 @@
       "sc": 78
     },
     {
-      "k": "TYPO3-Solr/ext-solr#4502",
-      "fs": 1797585825,
-      "sc": 77
+      "k": "docker/model-runner#925",
+      "fs": 1795258609,
+      "sc": 78
     },
     {
-      "k": "ecmwf/WeatherGenerator#1213",
-      "fs": 1794045260,
+      "k": "ChurchCRM/CRM#14679",
+      "fs": 1798455952,
+      "sc": 78
+    },
+    {
+      "k": "OpenRailAssociation/netzgrafik-editor-frontend#1612",
+      "fs": 1796925761,
+      "sc": 78
+    },
+    {
+      "k": "thunder-id/thunderid#3488",
+      "fs": 1797934125,
       "sc": 77
     },
     {
       "k": "prefix-dev/pixi#5609",
       "fs": 1794393438,
-      "sc": 77
-    },
-    {
-      "k": "caipe-io/ai-platform-engineering#1039",
-      "fs": 1797758186,
       "sc": 77
     },
     {
@@ -382,13 +402,13 @@
       "sc": 77
     },
     {
-      "k": "docker/model-runner#925",
-      "fs": 1795258609,
+      "k": "fullsend-ai/fullsend#2366",
+      "fs": 1793528575,
       "sc": 77
     },
     {
-      "k": "fullsend-ai/fullsend#2366",
-      "fs": 1793528575,
+      "k": "rtk-ai/rtk#3448",
+      "fs": 1798455952,
       "sc": 77
     },
     {
@@ -407,11 +427,6 @@
       "sc": 77
     },
     {
-      "k": "unoplatform/uno#24886",
-      "fs": 1796925761,
-      "sc": 77
-    },
-    {
       "k": "AixleHQ/flow#1203",
       "fs": 1797671617,
       "sc": 77
@@ -427,8 +442,33 @@
       "sc": 77
     },
     {
+      "k": "TYPO3-Solr/ext-solr#4502",
+      "fs": 1797585825,
+      "sc": 76
+    },
+    {
+      "k": "ecmwf/WeatherGenerator#1213",
+      "fs": 1794045260,
+      "sc": 76
+    },
+    {
+      "k": "crazy-goat/rabbit-stream#1229",
+      "fs": 1798455952,
+      "sc": 76
+    },
+    {
       "k": "MerginMaps/mobile#4605",
       "fs": 1795781200,
+      "sc": 76
+    },
+    {
+      "k": "rtk-ai/rtk#3386",
+      "fs": 1797585825,
+      "sc": 76
+    },
+    {
+      "k": "unoplatform/uno#24886",
+      "fs": 1796925761,
       "sc": 76
     },
     {
@@ -439,6 +479,16 @@
     {
       "k": "nextcloud/server#67451",
       "fs": 1797375086,
+      "sc": 76
+    },
+    {
+      "k": "nextcloud/server#67364",
+      "fs": 1798455952,
+      "sc": 76
+    },
+    {
+      "k": "caipe-io/ai-platform-engineering#1039",
+      "fs": 1797758186,
       "sc": 76
     },
     {
@@ -457,8 +507,8 @@
       "sc": 76
     },
     {
-      "k": "intrepidkarthi/orderbook#4",
-      "fs": 1797585825,
+      "k": "conda/rattler#1822",
+      "fs": 1791195710,
       "sc": 76
     },
     {
@@ -469,11 +519,6 @@
     {
       "k": "Automattic/harper#3306",
       "fs": 1792572161,
-      "sc": 76
-    },
-    {
-      "k": "rtk-ai/rtk#3386",
-      "fs": 1797585825,
       "sc": 76
     },
     {
@@ -492,6 +537,11 @@
       "sc": 76
     },
     {
+      "k": "OpenShock/API#216",
+      "fs": 1790238637,
+      "sc": 76
+    },
+    {
       "k": "manyfold3d/manyfold#4826",
       "fs": 1797934125,
       "sc": 76
@@ -507,13 +557,13 @@
       "sc": 75
     },
     {
-      "k": "nextcloud/server#67534",
-      "fs": 1797934125,
+      "k": "ChurchCRM/CRM#11466",
+      "fs": 1798277990,
       "sc": 75
     },
     {
-      "k": "nextcloud/server#67440",
-      "fs": 1798365837,
+      "k": "nextcloud/server#67534",
+      "fs": 1797934125,
       "sc": 75
     },
     {
@@ -552,8 +602,8 @@
       "sc": 75
     },
     {
-      "k": "kubefleet-dev/kubefleet#677",
-      "fs": 1796471311,
+      "k": "intrepidkarthi/orderbook#4",
+      "fs": 1797585825,
       "sc": 75
     },
     {
@@ -564,16 +614,6 @@
     {
       "k": "openzim/libzim#1113",
       "fs": 1797585825,
-      "sc": 75
-    },
-    {
-      "k": "zen-browser/desktop#15488",
-      "fs": 1796471311,
-      "sc": 75
-    },
-    {
-      "k": "OpenShock/API#216",
-      "fs": 1790238637,
       "sc": 75
     },
     {
@@ -592,8 +632,8 @@
       "sc": 75
     },
     {
-      "k": "ChurchCRM/CRM#11466",
-      "fs": 1798277990,
+      "k": "laraxot/laravelpizza.com#587",
+      "fs": 1798455952,
       "sc": 75
     },
     {
@@ -632,23 +672,23 @@
       "sc": 74
     },
     {
-      "k": "hotosm/drone-tm#567",
-      "fs": 1797585825,
-      "sc": 74
-    },
-    {
-      "k": "hovancik/stretchly#1757",
-      "fs": 1797098400,
-      "sc": 74
-    },
-    {
       "k": "bitcart/bitcart#481",
       "fs": 1797375086,
       "sc": 74
     },
     {
+      "k": "kubefleet-dev/kubefleet#677",
+      "fs": 1796471311,
+      "sc": 74
+    },
+    {
       "k": "infino-ai/infino#523",
       "fs": 1797585825,
+      "sc": 74
+    },
+    {
+      "k": "zen-browser/desktop#15488",
+      "fs": 1796471311,
       "sc": 74
     },
     {
@@ -664,11 +704,6 @@
     {
       "k": "geeksforsocialchange/PlaceCal#3272",
       "fs": 1795173389,
-      "sc": 74
-    },
-    {
-      "k": "gems-uff/sapos#669",
-      "fs": 1797182369,
       "sc": 74
     },
     {
@@ -692,13 +727,23 @@
       "sc": 73
     },
     {
+      "k": "codex-team/editor.js#2988",
+      "fs": 1798193377,
+      "sc": 73
+    },
+    {
       "k": "hotosm/drone-tm#608",
       "fs": 1797585825,
       "sc": 73
     },
     {
-      "k": "codex-team/editor.js#2988",
-      "fs": 1798193377,
+      "k": "hotosm/drone-tm#567",
+      "fs": 1797585825,
+      "sc": 73
+    },
+    {
+      "k": "hovancik/stretchly#1757",
+      "fs": 1797098400,
       "sc": 73
     },
     {
@@ -729,11 +774,6 @@
     {
       "k": "apache/seatunnel#10203",
       "fs": 1795781200,
-      "sc": 73
-    },
-    {
-      "k": "apache/sedona#2625",
-      "fs": 1792052601,
       "sc": 73
     },
     {
@@ -782,23 +822,13 @@
       "sc": 72
     },
     {
-      "k": "developmentseed/async-geotiff#17",
-      "fs": 1797934125,
-      "sc": 72
-    },
-    {
       "k": "urlvet/urlvet#47",
       "fs": 1796471311,
       "sc": 72
     },
     {
-      "k": "conda/rattler#1822",
-      "fs": 1791195710,
-      "sc": 72
-    },
-    {
-      "k": "UniversalRobots/Universal_Robots_Client_Library#595",
-      "fs": 1797758186,
+      "k": "apache/sedona#2625",
+      "fs": 1792052601,
       "sc": 72
     },
     {
@@ -822,18 +852,23 @@
       "sc": 71
     },
     {
+      "k": "developmentseed/async-geotiff#17",
+      "fs": 1797934125,
+      "sc": 71
+    },
+    {
       "k": "perses/perses#3222",
       "fs": 1794045260,
       "sc": 71
     },
     {
-      "k": "erpc/erpc#858",
-      "fs": 1797758186,
+      "k": "keploy/keploy#3649",
+      "fs": 1796557155,
       "sc": 71
     },
     {
-      "k": "lightninglabs/wavelength#665",
-      "fs": 1794481260,
+      "k": "erpc/erpc#858",
+      "fs": 1797758186,
       "sc": 71
     },
     {
@@ -852,6 +887,16 @@
       "sc": 71
     },
     {
+      "k": "UniversalRobots/Universal_Robots_Client_Library#595",
+      "fs": 1797758186,
+      "sc": 71
+    },
+    {
+      "k": "ForNeVeR/TruePath#165",
+      "fs": 1792916863,
+      "sc": 71
+    },
+    {
       "k": "plotly/plotly.js#8265",
       "fs": 1797585825,
       "sc": 71
@@ -862,11 +907,6 @@
       "sc": 70
     },
     {
-      "k": "dataiku/kiji-proxy#427",
-      "fs": 1792829817,
-      "sc": 70
-    },
-    {
       "k": "manyfold3d/manyfold#4642",
       "fs": 1797934125,
       "sc": 70
@@ -874,11 +914,6 @@
     {
       "k": "zen-browser/desktop#13020",
       "fs": 1790238637,
-      "sc": 70
-    },
-    {
-      "k": "gsong/ccmcp#57",
-      "fs": 1797671617,
       "sc": 70
     },
     {
@@ -897,18 +932,23 @@
       "sc": 70
     },
     {
+      "k": "inveniosoftware/invenio-app-rdm#3382",
+      "fs": 1795865956,
+      "sc": 70
+    },
+    {
       "k": "sgl-project/sglang#10585",
       "fs": 1792052601,
       "sc": 70
     },
     {
-      "k": "luuuc/sense#170",
+      "k": "lightninglabs/wavelength#665",
       "fs": 1794481260,
       "sc": 70
     },
     {
-      "k": "eclipse-fastbelt/fastbelt#140",
-      "fs": 1797671617,
+      "k": "luuuc/sense#170",
+      "fs": 1794481260,
       "sc": 70
     },
     {
@@ -922,13 +962,13 @@
       "sc": 70
     },
     {
-      "k": "ForNeVeR/TruePath#165",
-      "fs": 1792916863,
-      "sc": 70
+      "k": "dataiku/kiji-proxy#427",
+      "fs": 1792829817,
+      "sc": 69
     },
     {
-      "k": "ChurchCRM/CRM#8850",
-      "fs": 1798365837,
+      "k": "gsong/ccmcp#57",
+      "fs": 1797671617,
       "sc": 69
     },
     {
@@ -942,13 +982,8 @@
       "sc": 69
     },
     {
-      "k": "WillCodeForCats/solaredge-modbus-multi#912",
-      "fs": 1797934125,
-      "sc": 69
-    },
-    {
-      "k": "garudust-org/garudust-agent#124",
-      "fs": 1798365837,
+      "k": "eclipse-fastbelt/fastbelt#140",
+      "fs": 1797671617,
       "sc": 69
     },
     {
@@ -972,11 +1007,6 @@
       "sc": 69
     },
     {
-      "k": "PlanSys2/ros2_planning_system#506",
-      "fs": 1798365837,
-      "sc": 69
-    },
-    {
       "k": "dotnet/maui#32465",
       "fs": 1793789174,
       "sc": 69
@@ -984,6 +1014,11 @@
     {
       "k": "manyfold3d/manyfold#4827",
       "fs": 1797934125,
+      "sc": 68
+    },
+    {
+      "k": "laraxot/laravelpizza.com#576",
+      "fs": 1798455952,
       "sc": 68
     },
     {
@@ -1042,6 +1077,11 @@
       "sc": 68
     },
     {
+      "k": "garudust-org/garudust-agent#124",
+      "fs": 1798365837,
+      "sc": 68
+    },
+    {
       "k": "Guepard-Corp/gfs#65",
       "fs": 1797671617,
       "sc": 68
@@ -1052,8 +1092,8 @@
       "sc": 68
     },
     {
-      "k": "apache/kvrocks#3128",
-      "fs": 1795952789,
+      "k": "uyuni-project/uyuni#12520",
+      "fs": 1798193377,
       "sc": 68
     },
     {
@@ -1112,16 +1152,6 @@
       "sc": 67
     },
     {
-      "k": "keploy/keploy#3649",
-      "fs": 1796557155,
-      "sc": 67
-    },
-    {
-      "k": "Alia5/VIIPER#9",
-      "fs": 1796925761,
-      "sc": 67
-    },
-    {
       "k": "ymtdzzz/otel-tui#415",
       "fs": 1789199920,
       "sc": 67
@@ -1137,8 +1167,8 @@
       "sc": 67
     },
     {
-      "k": "uyuni-project/uyuni#12520",
-      "fs": 1798193377,
+      "k": "apache/kvrocks#3128",
+      "fs": 1795952789,
       "sc": 67
     },
     {
@@ -1157,18 +1187,8 @@
       "sc": 66
     },
     {
-      "k": "DeltaV-Station/Delta-v#5777",
-      "fs": 1798277990,
-      "sc": 66
-    },
-    {
       "k": "publicmap/amche-atlas#189",
       "fs": 1797758186,
-      "sc": 66
-    },
-    {
-      "k": "inveniosoftware/invenio-app-rdm#3382",
-      "fs": 1795865956,
       "sc": 66
     },
     {
@@ -1177,28 +1197,13 @@
       "sc": 66
     },
     {
-      "k": "m2lines/Samudra#525",
-      "fs": 1793528575,
-      "sc": 66
-    },
-    {
-      "k": "grafana/cloudcost-exporter#1027",
-      "fs": 1793528575,
+      "k": "Alia5/VIIPER#9",
+      "fs": 1796925761,
       "sc": 66
     },
     {
       "k": "teamtype/teamtype#433",
       "fs": 1797585825,
-      "sc": 66
-    },
-    {
-      "k": "aws/aws-lambda-rust-runtime#1012",
-      "fs": 1795345243,
-      "sc": 66
-    },
-    {
-      "k": "tramhao/termusic#587",
-      "fs": 1788336155,
       "sc": 66
     },
     {
@@ -1222,8 +1227,8 @@
       "sc": 66
     },
     {
-      "k": "sgl-project/sglang#21085",
-      "fs": 1797585825,
+      "k": "DeltaV-Station/Delta-v#5777",
+      "fs": 1798277990,
       "sc": 65
     },
     {
@@ -1242,18 +1247,28 @@
       "sc": 65
     },
     {
-      "k": "xataio/pgstream#534",
-      "fs": 1791195710,
+      "k": "qumo-dev/gomoqt#54",
+      "fs": 1793528575,
       "sc": 65
     },
     {
-      "k": "orion-belt-dev/orion-belt#36",
-      "fs": 1796471311,
+      "k": "grafana/cloudcost-exporter#1027",
+      "fs": 1793528575,
+      "sc": 65
+    },
+    {
+      "k": "aws/aws-lambda-rust-runtime#1012",
+      "fs": 1795345243,
       "sc": 65
     },
     {
       "k": "GraphiteEditor/Graphite#3771",
       "fs": 1794393438,
+      "sc": 65
+    },
+    {
+      "k": "tramhao/termusic#587",
+      "fs": 1788336155,
       "sc": 65
     },
     {
@@ -1277,8 +1292,8 @@
       "sc": 64
     },
     {
-      "k": "DodoraApp/DodoStream#33",
-      "fs": 1798365837,
+      "k": "qumo-dev/gomoqt#55",
+      "fs": 1793528575,
       "sc": 64
     },
     {
@@ -1307,18 +1322,8 @@
       "sc": 64
     },
     {
-      "k": "spcl/serverless-benchmarks#266",
-      "fs": 1794916353,
-      "sc": 64
-    },
-    {
-      "k": "qumo-dev/gomoqt#55",
-      "fs": 1793528575,
-      "sc": 64
-    },
-    {
-      "k": "qumo-dev/gomoqt#54",
-      "fs": 1793528575,
+      "k": "xataio/pgstream#534",
+      "fs": 1791195710,
       "sc": 64
     },
     {
@@ -1327,8 +1332,18 @@
       "sc": 64
     },
     {
+      "k": "orion-belt-dev/orion-belt#36",
+      "fs": 1796471311,
+      "sc": 64
+    },
+    {
       "k": "ziuus/orbit-tui#10",
       "fs": 1798277990,
+      "sc": 64
+    },
+    {
+      "k": "google/xls#3472",
+      "fs": 1798455952,
       "sc": 64
     },
     {
@@ -1342,11 +1357,6 @@
       "sc": 64
     },
     {
-      "k": "near/mpc#2612",
-      "fs": 1797758186,
-      "sc": 63
-    },
-    {
       "k": "keploy/keploy#3521",
       "fs": 1797671617,
       "sc": 63
@@ -1357,23 +1367,13 @@
       "sc": 63
     },
     {
-      "k": "teamtype/teamtype#376",
-      "fs": 1797585825,
+      "k": "near/mpc#2612",
+      "fs": 1797758186,
       "sc": 63
     },
     {
       "k": "teamtype/teamtype#456",
       "fs": 1797585825,
-      "sc": 63
-    },
-    {
-      "k": "Scottcjn/rustchain-bounties#422",
-      "fs": 1796471311,
-      "sc": 63
-    },
-    {
-      "k": "UTDNebula/utd-trends#574",
-      "fs": 1795258609,
       "sc": 63
     },
     {
@@ -1412,13 +1412,28 @@
       "sc": 62
     },
     {
-      "k": "aden-hive/hive#6542",
-      "fs": 1797098400,
+      "k": "teamtype/teamtype#376",
+      "fs": 1797585825,
       "sc": 62
     },
     {
-      "k": "SioKCronin/swarmopt#49",
-      "fs": 1796925761,
+      "k": "Scottcjn/rustchain-bounties#422",
+      "fs": 1796471311,
+      "sc": 62
+    },
+    {
+      "k": "UTDNebula/utd-trends#574",
+      "fs": 1795258609,
+      "sc": 62
+    },
+    {
+      "k": "DhanushNehru/Ultimate-AI-Resources#5",
+      "fs": 1798455952,
+      "sc": 62
+    },
+    {
+      "k": "open-rmf/rmf_site#395",
+      "fs": 1792311017,
       "sc": 62
     },
     {
@@ -1447,8 +1462,18 @@
       "sc": 61
     },
     {
-      "k": "Scottcjn/rustchain-bounties#421",
+      "k": "Scottcjn/rustchain-bounties#2788",
+      "fs": 1798455952,
+      "sc": 61
+    },
+    {
+      "k": "aden-hive/hive#6542",
       "fs": 1797098400,
+      "sc": 61
+    },
+    {
+      "k": "kafbat/kafka-ui#1371",
+      "fs": 1797375086,
       "sc": 61
     },
     {
@@ -1462,8 +1487,8 @@
       "sc": 61
     },
     {
-      "k": "equinor/ert#12775",
-      "fs": 1793528575,
+      "k": "SioKCronin/swarmopt#49",
+      "fs": 1796925761,
       "sc": 61
     },
     {
@@ -1477,8 +1502,8 @@
       "sc": 61
     },
     {
-      "k": "gems-uff/sapos#600",
-      "fs": 1797182369,
+      "k": "qumo-dev/gomoqt#56",
+      "fs": 1793528575,
       "sc": 60
     },
     {
@@ -1487,23 +1512,8 @@
       "sc": 60
     },
     {
-      "k": "maximilian467/Developer-Island#3",
-      "fs": 1797934125,
-      "sc": 60
-    },
-    {
       "k": "virtualgenius/contextflow#7",
       "fs": 1797098400,
-      "sc": 60
-    },
-    {
-      "k": "kafbat/kafka-ui#1371",
-      "fs": 1797375086,
-      "sc": 60
-    },
-    {
-      "k": "SableClient/Sable-Legacy#361",
-      "fs": 1797182369,
       "sc": 60
     },
     {
@@ -1542,8 +1552,8 @@
       "sc": 59
     },
     {
-      "k": "qumo-dev/gomoqt#56",
-      "fs": 1793528575,
+      "k": "maximilian467/Developer-Island#3",
+      "fs": 1797934125,
       "sc": 59
     },
     {
@@ -1567,6 +1577,11 @@
       "sc": 59
     },
     {
+      "k": "SableClient/Sable-Legacy#361",
+      "fs": 1797182369,
+      "sc": 59
+    },
+    {
       "k": "syself/cluster-api-provider-hetzner#1682",
       "fs": 1797375086,
       "sc": 59
@@ -1582,11 +1597,6 @@
       "sc": 59
     },
     {
-      "k": "open-rmf/rmf_site#395",
-      "fs": 1792311017,
-      "sc": 59
-    },
-    {
       "k": "rosenpass/rosenpass#757",
       "fs": 1796471311,
       "sc": 59
@@ -1594,11 +1604,6 @@
     {
       "k": "finos/fluxnova-bpm-platform#187",
       "fs": 1792052601,
-      "sc": 59
-    },
-    {
-      "k": "apache/fluss#3179",
-      "fs": 1796471311,
       "sc": 59
     },
     {
@@ -1614,6 +1619,11 @@
     {
       "k": "virtualgenius/contextflow#10",
       "fs": 1795781200,
+      "sc": 58
+    },
+    {
+      "k": "nitrocloudofficial/nitrostack#15",
+      "fs": 1798455952,
       "sc": 58
     },
     {
@@ -1657,19 +1667,14 @@
       "sc": 57
     },
     {
-      "k": "Azure/LogicAppsUX#8822",
-      "fs": 1794739189,
-      "sc": 57
-    },
-    {
-      "k": "Submitty/Submitty#13178",
-      "fs": 1798106770,
-      "sc": 57
-    },
-    {
       "k": "0xMiden/miden-vm#2687",
       "fs": 1788855155,
       "sc": 57
+    },
+    {
+      "k": "keploy/keploy#3298",
+      "fs": 1797758186,
+      "sc": 56
     },
     {
       "k": "mi6/ic-ui-kit#4227",
@@ -1679,11 +1684,6 @@
     {
       "k": "mi6/ic-ui-kit#4228",
       "fs": 1797182369,
-      "sc": 56
-    },
-    {
-      "k": "keploy/keploy#3298",
-      "fs": 1797758186,
       "sc": 56
     },
     {
@@ -1697,8 +1697,23 @@
       "sc": 56
     },
     {
+      "k": "Azure/LogicAppsUX#8822",
+      "fs": 1794739189,
+      "sc": 56
+    },
+    {
+      "k": "Submitty/Submitty#13178",
+      "fs": 1798106770,
+      "sc": 56
+    },
+    {
       "k": "super-productivity/super-productivity#4991",
       "fs": 1798106770,
+      "sc": 56
+    },
+    {
+      "k": "Hylozoic/hylo#868",
+      "fs": 1798455952,
       "sc": 56
     },
     {
@@ -1712,6 +1727,11 @@
       "sc": 56
     },
     {
+      "k": "apache/fluss#2031",
+      "fs": 1798455952,
+      "sc": 56
+    },
+    {
       "k": "WayfireWM/wf-shell#529",
       "fs": 1795952789,
       "sc": 56
@@ -1720,6 +1740,11 @@
       "k": "glpi-project/glpi#22377",
       "fs": 1796557155,
       "sc": 56
+    },
+    {
+      "k": "docker/model-runner#613",
+      "fs": 1798455952,
+      "sc": 55
     },
     {
       "k": "trinodb/trino#27600",
