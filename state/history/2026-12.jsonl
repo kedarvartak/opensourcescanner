@@ -1174,3 +1174,31 @@
 {"ts":1798487009,"k":"crazy-goat/rabbit-stream#1229","e":"dropped","why":"closed"}
 {"ts":1798487009,"k":"gsong/ccmcp#55","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1798514845,"k":"XMCesari/drawpyo#84","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798540934,"k":"alirux/tandem-transactional-outbox-kafka#44","e":"listed","sc":89}
+{"ts":1798540934,"k":"alirux/tandem-transactional-outbox-kafka#54","e":"listed","sc":86}
+{"ts":1798540934,"k":"alirux/tandem-transactional-outbox-kafka#47","e":"listed","sc":84}
+{"ts":1798540934,"k":"0xfurai/peekaping#238","e":"listed","sc":83}
+{"ts":1798540934,"k":"AixleHQ/flow#1200","e":"listed","sc":73}
+{"ts":1798540934,"k":"DeltaV-Station/Delta-v#6516","e":"listed","sc":71}
+{"ts":1798540934,"k":"ChurchCRM/CRM#11525","e":"listed","sc":70}
+{"ts":1798540934,"k":"hardwood-hq/hardwood#336","e":"listed","sc":67}
+{"ts":1798540934,"k":"meshery-extensions/shape-builder#76","e":"listed","sc":58}
+{"ts":1798540934,"k":"NatLabRockies/routee-compass#357","e":"listed","sc":58}
+{"ts":1798540934,"k":"mozilla/translations#1268","e":"listed","sc":57}
+{"ts":1798540934,"k":"XMCesari/drawpyo#84","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"fluent/fluent-plugin-opensearch#233","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"CH-Abhinav/JNum#2","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"CH-Abhinav/JNum#6","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"CH-Abhinav/JNum#4","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"uber-go/nilaway#365","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"ChurchCRM/CRM#14679","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"AixleHQ/flow#1203","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"crazy-goat/rabbit-stream#1229","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"gsong/ccmcp#55","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"eclipse-fastbelt/fastbelt#140","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"DeltaV-Station/Delta-v#5777","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"bpwhelan/GameSentenceMiner#517","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"aden-hive/hive#2310","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"opensearch-project/opensearch-build#5704","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"SableClient/Sable-Legacy#361","e":"dropped","why":"not_in_board"}
+{"ts":1798540934,"k":"GraphiteEditor/Graphite#2879","e":"dropped","why":"not_in_board"}

@@ -473,10 +473,10 @@
     "hasTests": false
   },
   "Kuadrant/kuadrant-operator": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 20,
-    "outsiderMergeRate": 0.8,
-    "mergedCount": 16,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 19,
+    "outsiderMergeRate": 0.7894736842105263,
+    "mergedCount": 15,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 2,
@@ -726,13 +726,13 @@
     "hasTests": true
   },
   "NatLabRockies/routee-compass": {
-    "computedAt": "2026-11-01T10:22:56.077Z",
-    "outsiderPRs": 8,
-    "outsiderMergeRate": 0.75,
-    "mergedCount": 6,
-    "rottingPRs": 2,
-    "medianResponseHours": 148,
-    "responseSamples": 17,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 5,
+    "outsiderMergeRate": 0.8,
+    "mergedCount": 4,
+    "rottingPRs": 1,
+    "medianResponseHours": 102,
+    "responseSamples": 22,
     "hasCI": true,
     "hasTests": false
   },
@@ -1144,13 +1144,13 @@
     "hasTests": false
   },
   "OpenDreamProject/OpenDream": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 12,
-    "outsiderMergeRate": 0.9166666666666666,
-    "mergedCount": 11,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 1,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 5,
-    "responseSamples": 6,
+    "medianResponseHours": 0,
+    "responseSamples": 7,
     "hasCI": true,
     "hasTests": false
   },
@@ -1166,10 +1166,10 @@
     "hasTests": true
   },
   "manyfold3d/manyfold": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 9,
-    "outsiderMergeRate": 1,
-    "mergedCount": 9,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 21,
+    "outsiderMergeRate": 0.8095238095238095,
+    "mergedCount": 17,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -2816,10 +2816,10 @@
     "hasTests": true
   },
   "hackforla/tdm-calculator": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 7,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 11,
     "outsiderMergeRate": 1,
-    "mergedCount": 7,
+    "mergedCount": 11,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 2,
@@ -3454,13 +3454,13 @@
     "hasTests": false
   },
   "keploy/keploy": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 2,
+    "outsiderMergeRate": 0,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 4,
-    "responseSamples": 5,
+    "medianResponseHours": 1,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": true
   },
@@ -4026,13 +4026,13 @@
     "hasTests": false
   },
   "hardwood-hq/hardwood": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 4,
-    "outsiderMergeRate": 0.75,
-    "mergedCount": 3,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 1,
+    "mergedCount": 1,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
-    "responseSamples": 10,
+    "medianResponseHours": 45,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": false
   },
@@ -4609,13 +4609,13 @@
     "hasTests": true
   },
   "glpi-project/glpi": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 2,
-    "outsiderMergeRate": 0,
-    "mergedCount": 0,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 0.8333333333333334,
+    "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 0,
+    "medianResponseHours": 0,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": true
   },
@@ -9900,7 +9900,7 @@
     "hasTests": true
   },
   "valeriansaliou/sonic": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
+    "computedAt": "2026-12-29T10:42:14.793Z",
     "outsiderPRs": 11,
     "outsiderMergeRate": 0.7272727272727273,
     "mergedCount": 8,
@@ -10461,9 +10461,9 @@
     "hasTests": true
   },
   "maximilian467/Developer-Island": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 14,
-    "outsiderMergeRate": 0.21428571428571427,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 0.2,
     "mergedCount": 3,
     "rottingPRs": 0,
     "medianResponseHours": null,
@@ -11616,13 +11616,13 @@
     "hasTests": true
   },
   "rubyforgood/casa": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 10,
-    "outsiderMergeRate": 0.9,
-    "mergedCount": 9,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 1,
+    "mergedCount": 15,
     "rottingPRs": 0,
-    "medianResponseHours": 2,
-    "responseSamples": 3,
+    "medianResponseHours": null,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": false
   },
@@ -11748,13 +11748,13 @@
     "hasTests": false
   },
   "0xfurai/peekaping": {
-    "computedAt": "2026-12-20T09:16:26.963Z",
+    "computedAt": "2026-12-29T10:42:14.793Z",
     "outsiderPRs": 0,
     "outsiderMergeRate": null,
     "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 2976,
-    "responseSamples": 7,
+    "medianResponseHours": 0,
+    "responseSamples": 14,
     "hasCI": true,
     "hasTests": false
   },
@@ -12386,10 +12386,10 @@
     "hasTests": true
   },
   "mozilla-ai/cq": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 17,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 13,
     "outsiderMergeRate": 1,
-    "mergedCount": 17,
+    "mergedCount": 13,
     "rottingPRs": 0,
     "medianResponseHours": 15,
     "responseSamples": 3,
@@ -12397,13 +12397,13 @@
     "hasTests": false
   },
   "velox-foundation/velox": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 4,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 7,
     "outsiderMergeRate": 1,
-    "mergedCount": 4,
+    "mergedCount": 7,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 1,
+    "responseSamples": 0,
     "hasCI": true,
     "hasTests": false
   },
@@ -12958,20 +12958,20 @@
     "hasTests": true
   },
   "nanocoai/nanoclaw": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 7,
-    "outsiderMergeRate": 0.14285714285714285,
-    "mergedCount": 1,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 0.6666666666666666,
+    "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 98,
-    "responseSamples": 6,
+    "medianResponseHours": null,
+    "responseSamples": 1,
     "hasCI": true,
     "hasTests": false
   },
   "developmentseed/async-geotiff": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 16,
-    "outsiderMergeRate": 0.9375,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 1,
     "mergedCount": 15,
     "rottingPRs": 1,
     "medianResponseHours": 9,
@@ -12991,18 +12991,18 @@
     "hasTests": true
   },
   "anonfaded/FadCam": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 4,
-    "outsiderMergeRate": 0.25,
-    "mergedCount": 1,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 3,
+    "outsiderMergeRate": 0.6666666666666666,
+    "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 7,
+    "medianResponseHours": 5,
     "responseSamples": 17,
     "hasCI": true,
     "hasTests": false
   },
   "G4SBO/PatchLight": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
+    "computedAt": "2026-12-29T10:42:14.793Z",
     "outsiderPRs": 3,
     "outsiderMergeRate": 1,
     "mergedCount": 3,
@@ -13024,10 +13024,10 @@
     "hasTests": false
   },
   "crazy-goat/rabbit-stream": {
-    "computedAt": "2026-12-22T10:08:45.972Z",
-    "outsiderPRs": 1,
+    "computedAt": "2026-12-29T10:42:14.793Z",
+    "outsiderPRs": 3,
     "outsiderMergeRate": 1,
-    "mergedCount": 1,
+    "mergedCount": 3,
     "rottingPRs": 0,
     "medianResponseHours": 24,
     "responseSamples": 11,
