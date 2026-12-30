@@ -825,12 +825,12 @@
     "hasTests": false
   },
   "Wynntils/Wynntils": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
-    "outsiderPRs": 6,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 3,
     "outsiderMergeRate": 1,
-    "mergedCount": 6,
+    "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
+    "medianResponseHours": 7,
     "responseSamples": 19,
     "hasCI": true,
     "hasTests": false
@@ -2387,10 +2387,10 @@
     "hasTests": false
   },
   "digitalfabrik/entitlementcard": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
-    "outsiderPRs": 22,
-    "outsiderMergeRate": 0.8636363636363636,
-    "mergedCount": 19,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 20,
+    "outsiderMergeRate": 0.85,
+    "mergedCount": 17,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -3091,13 +3091,13 @@
     "hasTests": true
   },
   "digitalfabrik/integreat-cms": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
+    "computedAt": "2026-12-30T10:34:05.309Z",
     "outsiderPRs": 11,
     "outsiderMergeRate": 0.9090909090909091,
     "mergedCount": 10,
     "rottingPRs": 0,
-    "medianResponseHours": 17,
-    "responseSamples": 10,
+    "medianResponseHours": 31,
+    "responseSamples": 11,
     "hasCI": true,
     "hasTests": true
   },
@@ -5819,13 +5819,13 @@
     "hasTests": true
   },
   "agilare/ladecadanse": {
-    "computedAt": "2026-09-11T08:06:21.559Z",
+    "computedAt": "2026-12-30T10:34:05.309Z",
     "outsiderPRs": 17,
     "outsiderMergeRate": 0.9411764705882353,
     "mergedCount": 16,
-    "rottingPRs": 1,
-    "medianResponseHours": 414,
-    "responseSamples": 10,
+    "rottingPRs": 0,
+    "medianResponseHours": 497,
+    "responseSamples": 6,
     "hasCI": false,
     "hasTests": true
   },
@@ -6303,7 +6303,7 @@
     "hasTests": true
   },
   "ethereum-optimism/actions": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
+    "computedAt": "2026-12-30T10:34:05.309Z",
     "outsiderPRs": 11,
     "outsiderMergeRate": 0.9090909090909091,
     "mergedCount": 10,
@@ -6699,10 +6699,10 @@
     "hasTests": false
   },
   "besu-eth/besu": {
-    "computedAt": "2026-09-03T08:09:11.804Z",
-    "outsiderPRs": 12,
-    "outsiderMergeRate": 0.9166666666666666,
-    "mergedCount": 11,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 0,
+    "outsiderMergeRate": null,
+    "mergedCount": 0,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -7359,10 +7359,10 @@
     "hasTests": true
   },
   "syself/cluster-api-provider-hetzner": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
-    "outsiderPRs": 17,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 16,
     "outsiderMergeRate": 1,
-    "mergedCount": 17,
+    "mergedCount": 16,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
@@ -8118,13 +8118,13 @@
     "hasTests": true
   },
   "lbr-stack/lbr_fri_ros2_stack": {
-    "computedAt": "2026-09-17T08:42:38.997Z",
-    "outsiderPRs": 5,
-    "outsiderMergeRate": 0.6,
-    "mergedCount": 3,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 4,
+    "outsiderMergeRate": 0.5,
+    "mergedCount": 2,
     "rottingPRs": 0,
-    "medianResponseHours": 32,
-    "responseSamples": 23,
+    "medianResponseHours": 4,
+    "responseSamples": 24,
     "hasCI": true,
     "hasTests": false
   },
@@ -8767,7 +8767,7 @@
     "hasTests": true
   },
   "kafbat/kafka-ui": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
+    "computedAt": "2026-12-30T10:34:05.309Z",
     "outsiderPRs": 12,
     "outsiderMergeRate": 0.08333333333333333,
     "mergedCount": 1,
@@ -9702,13 +9702,13 @@
     "hasTests": true
   },
   "Shman4ik/pgNimbus": {
-    "computedAt": "2026-10-08T10:17:57.221Z",
-    "outsiderPRs": 1,
-    "outsiderMergeRate": 1,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.1,
     "mergedCount": 1,
     "rottingPRs": 0,
-    "medianResponseHours": 1708,
-    "responseSamples": 9,
+    "medianResponseHours": 219,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": true
   },
@@ -9878,13 +9878,13 @@
     "hasTests": true
   },
   "flint-fyi/flint": {
-    "computedAt": "2026-11-27T12:06:40.826Z",
-    "outsiderPRs": 13,
-    "outsiderMergeRate": 0.9230769230769231,
-    "mergedCount": 12,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 2,
+    "outsiderMergeRate": 0.5,
+    "mergedCount": 1,
     "rottingPRs": 0,
-    "medianResponseHours": 5,
-    "responseSamples": 9,
+    "medianResponseHours": 1,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": false
   },
@@ -10604,13 +10604,13 @@
     "hasTests": false
   },
   "KSAModding/Borea": {
-    "computedAt": "2026-10-24T08:16:58.016Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
-    "mergedCount": 0,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 18,
+    "outsiderMergeRate": 0.9444444444444444,
+    "mergedCount": 17,
     "rottingPRs": 0,
-    "medianResponseHours": null,
-    "responseSamples": 1,
+    "medianResponseHours": 5,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": true
   },
@@ -11088,13 +11088,13 @@
     "hasTests": false
   },
   "codeforboston/maple": {
-    "computedAt": "2026-12-12T18:00:00.185Z",
-    "outsiderPRs": 5,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 10,
     "outsiderMergeRate": 1,
-    "mergedCount": 5,
+    "mergedCount": 10,
     "rottingPRs": 0,
-    "medianResponseHours": 2,
-    "responseSamples": 5,
+    "medianResponseHours": 17,
+    "responseSamples": 3,
     "hasCI": true,
     "hasTests": true
   },
@@ -11407,13 +11407,13 @@
     "hasTests": true
   },
   "bitcart/bitcart": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
+    "computedAt": "2026-12-30T10:34:05.309Z",
     "outsiderPRs": 5,
     "outsiderMergeRate": 0.6,
     "mergedCount": 3,
     "rottingPRs": 0,
-    "medianResponseHours": 29,
-    "responseSamples": 10,
+    "medianResponseHours": 27,
+    "responseSamples": 11,
     "hasCI": true,
     "hasTests": true
   },
@@ -12661,10 +12661,10 @@
     "hasTests": true
   },
   "mcgill-courses/mcgill.courses": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
-    "outsiderPRs": 12,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 23,
     "outsiderMergeRate": 1,
-    "mergedCount": 12,
+    "mergedCount": 23,
     "rottingPRs": 0,
     "medianResponseHours": 8,
     "responseSamples": 6,
@@ -12683,10 +12683,10 @@
     "hasTests": false
   },
   "greshake/i3status-rust": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
-    "outsiderPRs": 12,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 10,
     "outsiderMergeRate": 1,
-    "mergedCount": 12,
+    "mergedCount": 10,
     "rottingPRs": 0,
     "medianResponseHours": 44,
     "responseSamples": 21,
@@ -12716,13 +12716,13 @@
     "hasTests": false
   },
   "YosysHQ/yosys": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
-    "outsiderPRs": 6,
-    "outsiderMergeRate": 0.5,
-    "mergedCount": 3,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 1,
+    "mergedCount": 7,
     "rottingPRs": 0,
     "medianResponseHours": 17,
-    "responseSamples": 13,
+    "responseSamples": 5,
     "hasCI": true,
     "hasTests": true
   },
@@ -13035,10 +13035,10 @@
     "hasTests": true
   },
   "Vorckea/yfinance-service": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
-    "outsiderPRs": 20,
-    "outsiderMergeRate": 0.95,
-    "mergedCount": 19,
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 16,
+    "outsiderMergeRate": 1,
+    "mergedCount": 16,
     "rottingPRs": 0,
     "medianResponseHours": 154,
     "responseSamples": 12,
@@ -13046,7 +13046,7 @@
     "hasTests": true
   },
   "dmarc-analyzer-net/DmarcAnalyzerApp": {
-    "computedAt": "2026-12-23T09:51:07.702Z",
+    "computedAt": "2026-12-30T10:34:05.309Z",
     "outsiderPRs": 25,
     "outsiderMergeRate": 0.96,
     "mergedCount": 24,
@@ -13303,6 +13303,39 @@
     "outsiderPRs": 22,
     "outsiderMergeRate": 1,
     "mergedCount": 22,
+    "rottingPRs": 0,
+    "medianResponseHours": null,
+    "responseSamples": 0,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "robbievanleeuwen/section-properties": {
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 0.6666666666666666,
+    "mergedCount": 6,
+    "rottingPRs": 0,
+    "medianResponseHours": 58,
+    "responseSamples": 17,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "msoedov/mesa": {
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 19,
+    "outsiderMergeRate": 1,
+    "mergedCount": 19,
+    "rottingPRs": 0,
+    "medianResponseHours": 47,
+    "responseSamples": 19,
+    "hasCI": true,
+    "hasTests": false
+  },
+  "glincker/sslx": {
+    "computedAt": "2026-12-30T10:34:05.309Z",
+    "outsiderPRs": 18,
+    "outsiderMergeRate": 0.9444444444444444,
+    "mergedCount": 17,
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,

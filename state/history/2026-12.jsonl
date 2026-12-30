@@ -1209,3 +1209,37 @@
 {"ts":1798595126,"k":"rtk-ai/rtk#3448","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1798595126,"k":"garudust-org/garudust-agent#124","e":"dropped","why":"closed"}
 {"ts":1798595126,"k":"Submitty/Submitty#13178","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798626845,"k":"msoedov/mesa#16","e":"listed","sc":85}
+{"ts":1798626845,"k":"codeforboston/maple#1955","e":"listed","sc":83}
+{"ts":1798626845,"k":"msoedov/mesa#15","e":"listed","sc":82}
+{"ts":1798626845,"k":"datazip-inc/olake-go#659","e":"listed","sc":81}
+{"ts":1798626845,"k":"robbievanleeuwen/section-properties#566","e":"listed","sc":79}
+{"ts":1798626845,"k":"lbr-stack/lbr_fri_ros2_stack#408","e":"listed","sc":79}
+{"ts":1798626845,"k":"ChurchCRM/CRM#14789","e":"listed","sc":79}
+{"ts":1798626845,"k":"ChurchCRM/CRM#11473","e":"listed","sc":78}
+{"ts":1798626845,"k":"KSAModding/Borea#933","e":"listed","sc":78}
+{"ts":1798626845,"k":"nextcloud/server#66497","e":"listed","sc":75}
+{"ts":1798626845,"k":"rtk-ai/rtk#1222","e":"listed","sc":75}
+{"ts":1798626845,"k":"flint-fyi/flint#2347","e":"listed","sc":75}
+{"ts":1798626845,"k":"ChurchCRM/CRM#11475","e":"listed","sc":74}
+{"ts":1798626845,"k":"besu-eth/besu#11656","e":"listed","sc":71}
+{"ts":1798626845,"k":"agilare/ladecadanse#211","e":"listed","sc":70}
+{"ts":1798626845,"k":"glincker/sslx#24","e":"listed","sc":69}
+{"ts":1798626845,"k":"glincker/sslx#22","e":"listed","sc":68}
+{"ts":1798626845,"k":"glincker/sslx#21","e":"listed","sc":68}
+{"ts":1798626845,"k":"DeltaV-Station/Delta-v#4551","e":"listed","sc":67}
+{"ts":1798626845,"k":"bazel-contrib/rules_jvm_external#1645","e":"listed","sc":61}
+{"ts":1798626845,"k":"Shman4ik/pgNimbus#356","e":"listed","sc":55}
+{"ts":1798626845,"k":"crazy-goat/rabbit-stream#1095","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"redhat-et/ripwire#146","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"OpenRailAssociation/netzgrafik-editor-frontend#1612","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"rtk-ai/rtk#3448","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"nextcloud/server#67451","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"ChurchCRM/CRM#11525","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"0xMiden/compiler#1060","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"garudust-org/garudust-agent#124","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"hardwood-hq/hardwood#336","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"DeltaV-Station/Delta-v#5062","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"DhanushNehru/Ultimate-AI-Resources#5","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"Submitty/Submitty#13178","e":"dropped","why":"not_in_board"}
+{"ts":1798626845,"k":"docker/model-runner#613","e":"dropped","why":"not_in_board"}
