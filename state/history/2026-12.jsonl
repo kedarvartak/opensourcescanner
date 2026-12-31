@@ -1290,3 +1290,4 @@
 {"ts":1798712689,"k":"DodoraApp/DodoStream#22","e":"dropped","why":"not_in_board"}
 {"ts":1798712689,"k":"tramhao/termusic#587","e":"dropped","why":"not_in_board"}
 {"ts":1798712689,"k":"getsentry/sentry-unity#2659","e":"dropped","why":"not_in_board"}
+{"ts":1798736252,"k":"alirux/tandem-transactional-outbox-kafka#47","e":"dropped","why":"takeability: assigned"}
