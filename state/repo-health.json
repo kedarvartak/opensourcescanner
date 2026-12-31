@@ -231,13 +231,13 @@
     "hasTests": false
   },
   "nextcloud/spreed": {
-    "computedAt": "2026-11-17T11:52:33.599Z",
-    "outsiderPRs": 14,
-    "outsiderMergeRate": 1,
-    "mergedCount": 14,
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 15,
+    "outsiderMergeRate": 0.8666666666666667,
+    "mergedCount": 13,
     "rottingPRs": 0,
-    "medianResponseHours": 5,
-    "responseSamples": 13,
+    "medianResponseHours": 2,
+    "responseSamples": 4,
     "hasCI": true,
     "hasTests": true
   },
@@ -2013,13 +2013,13 @@
     "hasTests": false
   },
   "super-productivity/super-productivity": {
-    "computedAt": "2026-12-24T10:06:10.685Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
-    "mergedCount": 0,
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 1,
+    "mergedCount": 1,
     "rottingPRs": 0,
     "medianResponseHours": null,
-    "responseSamples": 1,
+    "responseSamples": 2,
     "hasCI": true,
     "hasTests": false
   },
@@ -2299,13 +2299,13 @@
     "hasTests": false
   },
   "layer5io/docs": {
-    "computedAt": "2026-08-14T20:00:12.543Z",
-    "outsiderPRs": 17,
-    "outsiderMergeRate": 0.8235294117647058,
-    "mergedCount": 14,
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 5,
+    "outsiderMergeRate": 1,
+    "mergedCount": 5,
     "rottingPRs": 0,
-    "medianResponseHours": 2,
-    "responseSamples": 8,
+    "medianResponseHours": null,
+    "responseSamples": 2,
     "hasCI": true,
     "hasTests": false
   },
@@ -2915,13 +2915,13 @@
     "hasTests": false
   },
   "custom-components/zaptec": {
-    "computedAt": "2026-11-01T10:22:56.077Z",
-    "outsiderPRs": 14,
-    "outsiderMergeRate": 0.8571428571428571,
-    "mergedCount": 12,
-    "rottingPRs": 1,
-    "medianResponseHours": 218,
-    "responseSamples": 13,
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 10,
+    "outsiderMergeRate": 0.8,
+    "mergedCount": 8,
+    "rottingPRs": 0,
+    "medianResponseHours": 38,
+    "responseSamples": 10,
     "hasCI": true,
     "hasTests": true
   },
@@ -3322,13 +3322,13 @@
     "hasTests": false
   },
   "saivedant169/AegisFlow": {
-    "computedAt": "2026-12-12T18:00:00.185Z",
+    "computedAt": "2026-12-31T10:24:50.111Z",
     "outsiderPRs": 20,
-    "outsiderMergeRate": 0.35,
-    "mergedCount": 7,
+    "outsiderMergeRate": 0.4,
+    "mergedCount": 8,
     "rottingPRs": 0,
-    "medianResponseHours": 84,
-    "responseSamples": 12,
+    "medianResponseHours": 86,
+    "responseSamples": 8,
     "hasCI": true,
     "hasTests": true
   },
@@ -3608,13 +3608,13 @@
     "hasTests": true
   },
   "coconut-svsm/svsm": {
-    "computedAt": "2026-11-09T11:13:36.817Z",
-    "outsiderPRs": 4,
-    "outsiderMergeRate": 1,
-    "mergedCount": 4,
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 0,
+    "mergedCount": 0,
     "rottingPRs": 0,
-    "medianResponseHours": 129,
-    "responseSamples": 16,
+    "medianResponseHours": 73,
+    "responseSamples": 11,
     "hasCI": true,
     "hasTests": true
   },
@@ -9240,13 +9240,13 @@
     "hasTests": true
   },
   "marimo-team/marimo": {
-    "computedAt": "2026-12-20T09:16:26.963Z",
-    "outsiderPRs": 4,
-    "outsiderMergeRate": 0.5,
-    "mergedCount": 2,
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 7,
+    "outsiderMergeRate": 0.5714285714285714,
+    "mergedCount": 4,
     "rottingPRs": 0,
-    "medianResponseHours": 0,
-    "responseSamples": 5,
+    "medianResponseHours": 8,
+    "responseSamples": 4,
     "hasCI": true,
     "hasTests": true
   },
@@ -13068,24 +13068,24 @@
     "hasTests": true
   },
   "databricks/databricks-sql-python": {
-    "computedAt": "2026-12-24T10:06:10.685Z",
-    "outsiderPRs": 0,
-    "outsiderMergeRate": null,
-    "mergedCount": 0,
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 1,
+    "mergedCount": 1,
     "rottingPRs": 0,
-    "medianResponseHours": 3,
-    "responseSamples": 6,
+    "medianResponseHours": 1,
+    "responseSamples": 4,
     "hasCI": true,
     "hasTests": true
   },
   "alirux/tandem-transactional-outbox-kafka": {
-    "computedAt": "2026-12-24T10:06:10.685Z",
-    "outsiderPRs": 15,
-    "outsiderMergeRate": 0.8,
-    "mergedCount": 12,
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 9,
+    "outsiderMergeRate": 0.8888888888888888,
+    "mergedCount": 8,
     "rottingPRs": 0,
-    "medianResponseHours": 54,
-    "responseSamples": 30,
+    "medianResponseHours": 56,
+    "responseSamples": 25,
     "hasCI": true,
     "hasTests": false
   },
@@ -13339,6 +13339,72 @@
     "rottingPRs": 0,
     "medianResponseHours": null,
     "responseSamples": 0,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "AOSSIE-Org/SocialShareButton": {
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 1,
+    "outsiderMergeRate": 1,
+    "mergedCount": 1,
+    "rottingPRs": 0,
+    "medianResponseHours": 5,
+    "responseSamples": 7,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "jeremyckahn/chitchatter": {
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 6,
+    "outsiderMergeRate": 0.5,
+    "mergedCount": 3,
+    "rottingPRs": 0,
+    "medianResponseHours": 13,
+    "responseSamples": 11,
+    "hasCI": true,
+    "hasTests": false
+  },
+  "keys-vals/keys_values": {
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 5,
+    "outsiderMergeRate": 1,
+    "mergedCount": 5,
+    "rottingPRs": 0,
+    "medianResponseHours": 47,
+    "responseSamples": 10,
+    "hasCI": true,
+    "hasTests": true
+  },
+  "the-momentum/open-wearables": {
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 8,
+    "outsiderMergeRate": 0.75,
+    "mergedCount": 6,
+    "rottingPRs": 0,
+    "medianResponseHours": null,
+    "responseSamples": 2,
+    "hasCI": true,
+    "hasTests": false
+  },
+  "toadmytoad/ironbar": {
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 18,
+    "outsiderMergeRate": 0.9444444444444444,
+    "mergedCount": 17,
+    "rottingPRs": 0,
+    "medianResponseHours": 13,
+    "responseSamples": 14,
+    "hasCI": true,
+    "hasTests": false
+  },
+  "djeada/Standard-of-Iron": {
+    "computedAt": "2026-12-31T10:24:50.111Z",
+    "outsiderPRs": 5,
+    "outsiderMergeRate": 1,
+    "mergedCount": 5,
+    "rottingPRs": 0,
+    "medianResponseHours": null,
+    "responseSamples": 2,
     "hasCI": true,
     "hasTests": true
   }
