@@ -25,3 +25,8 @@
 {"ts":1798800872,"k":"natcap/invest#2088","e":"dropped","why":"not_in_board"}
 {"ts":1798800872,"k":"C7-Game/OpenCiv3#1021","e":"dropped","why":"not_in_board"}
 {"ts":1798800872,"k":"tursodatabase/turso#5361","e":"dropped","why":"not_in_board"}
+{"ts":1798823074,"k":"alirux/tandem-transactional-outbox-kafka#54","e":"dropped","why":"takeability: merged linked PR (stale)"}
+{"ts":1798823074,"k":"alirux/tandem-transactional-outbox-kafka#41","e":"dropped","why":"takeability: merged linked PR (stale)"}
+{"ts":1798823074,"k":"nextcloud/spreed#17496","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798823074,"k":"ChurchCRM/CRM#14978","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798823074,"k":"aws/aws-lambda-rust-runtime#1012","e":"dropped","why":"relevance: 18mo old and quiet"}
