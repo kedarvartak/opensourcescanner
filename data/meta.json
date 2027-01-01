@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-31T10:24:49.921Z",
   "nextRefreshAt": "2027-01-01T10:24:49.921Z",
   "counts": {
-    "issues": 357,
+    "issues": 356,
     "repos": 242,
     "languages": 10
   },
@@ -345,5 +345,5 @@
     },
     "passRate": 0.1268
   },
-  "revalidatedAt": "2026-12-31T16:57:32.441Z"
+  "revalidatedAt": "2027-01-01T01:46:32.812Z"
 }
