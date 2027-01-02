@@ -32,3 +32,45 @@
 {"ts":1798823074,"k":"aws/aws-lambda-rust-runtime#1012","e":"dropped","why":"relevance: 18mo old and quiet"}
 {"ts":1798854508,"k":"syself/cluster-api-provider-hetzner#1682","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1798854508,"k":"canonical/mir#4549","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798884603,"k":"symfony/symfony#64483","e":"listed","sc":87}
+{"ts":1798884603,"k":"rubyforgood/casa#7700","e":"listed","sc":82}
+{"ts":1798884603,"k":"rubyforgood/casa#7637","e":"listed","sc":81}
+{"ts":1798884603,"k":"rubyforgood/casa#7693","e":"listed","sc":80}
+{"ts":1798884603,"k":"rubyforgood/casa#7684","e":"listed","sc":80}
+{"ts":1798884603,"k":"nextcloud/server#66497","e":"listed","sc":79}
+{"ts":1798884603,"k":"nextcloud/server#60917","e":"listed","sc":78}
+{"ts":1798884603,"k":"JExcellence/JEHibernate#7","e":"listed","sc":76}
+{"ts":1798884603,"k":"gbdev/rgbds#1796","e":"listed","sc":76}
+{"ts":1798884603,"k":"JExcellence/JEHibernate#6","e":"listed","sc":72}
+{"ts":1798884603,"k":"mufeedvh/code2prompt#179","e":"listed","sc":71}
+{"ts":1798884603,"k":"AprilSylph/XKit-Rewritten#2199","e":"listed","sc":70}
+{"ts":1798884603,"k":"ArcadeMakerSources/ArcadeMaker#29","e":"listed","sc":70}
+{"ts":1798884603,"k":"SkriptLang/Skript#8919","e":"listed","sc":67}
+{"ts":1798884603,"k":"actix/actix-extras#587","e":"listed","sc":65}
+{"ts":1798884603,"k":"mind-inria/mri-nufft#365","e":"listed","sc":62}
+{"ts":1798884603,"k":"Scottcjn/rustchain-bounties#421","e":"listed","sc":61}
+{"ts":1798884603,"k":"fossasia/WPFAevent#400","e":"listed","sc":61}
+{"ts":1798884603,"k":"tursodatabase/turso#5361","e":"listed","sc":55}
+{"ts":1798884603,"k":"alirux/tandem-transactional-outbox-kafka#54","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"graphistry/pygraphistry#1033","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"symfony/symfony#64507","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"alirux/tandem-transactional-outbox-kafka#41","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"rubyforgood/casa#7295","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"rubyforgood/casa#7291","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"rubyforgood/casa#7468","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"nextcloud/spreed#17496","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"rubyforgood/casa#7308","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"nextcloud/server#67452","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"nextcloud/server#67364","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"AprilSylph/XKit-Rewritten#1832","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"ChurchCRM/CRM#14978","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"saivedant169/AegisFlow#121","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"aws/aws-lambda-rust-runtime#1012","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"Scottcjn/rustchain-bounties#422","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"cloudoperators/greenhouse#1957","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"syself/cluster-api-provider-hetzner#1682","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"NatLabRockies/routee-compass#357","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"9seconds/mtg#371","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"canonical/mir#4549","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"deskflow/deskflow#9135","e":"dropped","why":"not_in_board"}
+{"ts":1798884603,"k":"Shman4ik/pgNimbus#356","e":"dropped","why":"not_in_board"}
