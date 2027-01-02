@@ -30,3 +30,5 @@
 {"ts":1798823074,"k":"nextcloud/spreed#17496","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1798823074,"k":"ChurchCRM/CRM#14978","e":"dropped","why":"takeability: open linked PR"}
 {"ts":1798823074,"k":"aws/aws-lambda-rust-runtime#1012","e":"dropped","why":"relevance: 18mo old and quiet"}
+{"ts":1798854508,"k":"syself/cluster-api-provider-hetzner#1682","e":"dropped","why":"takeability: open linked PR"}
+{"ts":1798854508,"k":"canonical/mir#4549","e":"dropped","why":"takeability: open linked PR"}
